@@ -1,0 +1,16 @@
+# Written by sdlc-init.py.
+#
+# This directory is meant to be COMMITTED. profile.yml, plans/ and graph/ are how the next person to clone this
+# repository inherits its baseline instead of rebuilding one and hoping it matches yours.
+#
+# Everything ignored below belongs to ONE machine and would be wrong on the next.
+
+# The un-merged copy a re-run leaves behind when it finds you edited a generated file.
+*.new
+
+# Scratch: intermediates regenerated on demand, never an input to anything.
+.tmp/
+
+# Nothing here writes a credential - they live in the harness clone's .env and never under
+# .sdlc/. Ignored anyway: the cost of being wrong once is a secret in a public repository.
+.env

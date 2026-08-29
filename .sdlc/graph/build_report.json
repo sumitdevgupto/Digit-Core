@@ -1,0 +1,1240 @@
+{
+  "components": [
+    {
+      "claimed_by": [
+        "frontend-urls",
+        "maven-modules",
+        "npm-modules",
+        "openapi-specs",
+        "properties",
+        "sql-migrations",
+        "tests",
+        "kafka-consumers",
+        "kafka-producers",
+        "spring-call-concats",
+        "spring-controllers",
+        "spring-rest-calls"
+      ],
+      "name": "fork-digit-core",
+      "path": "fork-digit-core",
+      "role": "authoritative",
+      "stack": "java-maven"
+    }
+  ],
+  "components_unclaimed": [],
+  "contract_violations": [],
+  "extractors": [
+    {
+      "components": [],
+      "edges": 0,
+      "failed": "",
+      "globs": [
+        "docker-compose*.yml",
+        "docker-compose*.yaml",
+        "compose*.yml",
+        "compose*.yaml"
+      ],
+      "layer": "stack",
+      "module": "extractors/compose",
+      "name": "compose-services",
+      "nodes": 0,
+      "requires": [],
+      "unresolved": 0
+    },
+    {
+      "components": [
+        "fork-digit-core"
+      ],
+      "edges": 11,
+      "failed": "",
+      "globs": [
+        "*.js",
+        "*.jsx",
+        "*.mjs",
+        "*.cjs",
+        "*.ts",
+        "*.tsx",
+        "package.json"
+      ],
+      "layer": "stack",
+      "module": "extractors/frontend",
+      "name": "frontend-urls",
+      "nodes": 12,
+      "requires": [],
+      "unresolved": 0
+    },
+    {
+      "components": [],
+      "edges": 0,
+      "failed": "",
+      "globs": [
+        "build.gradle",
+        "settings.gradle"
+      ],
+      "layer": "stack",
+      "module": "extractors/gradle",
+      "name": "gradle-modules",
+      "nodes": 0,
+      "requires": [],
+      "unresolved": 0
+    },
+    {
+      "components": [],
+      "edges": 0,
+      "failed": "",
+      "globs": [
+        "templates/*.yaml",
+        "templates/*.yml"
+      ],
+      "layer": "stack",
+      "module": "extractors/helm",
+      "name": "helm-configmaps",
+      "nodes": 0,
+      "requires": [],
+      "unresolved": 0
+    },
+    {
+      "components": [],
+      "edges": 0,
+      "failed": "",
+      "globs": [
+        "values.yaml",
+        "values.yml",
+        "Chart.yaml",
+        "Chart.yml"
+      ],
+      "layer": "stack",
+      "module": "extractors/helm",
+      "name": "helm-deployments",
+      "nodes": 0,
+      "requires": [],
+      "unresolved": 0
+    },
+    {
+      "components": [],
+      "edges": 0,
+      "failed": "",
+      "globs": [
+        "*.py"
+      ],
+      "layer": "stack",
+      "module": "extractors/http_routes",
+      "name": "http-routes",
+      "nodes": 0,
+      "requires": [],
+      "unresolved": 0
+    },
+    {
+      "components": [
+        "fork-digit-core"
+      ],
+      "edges": 550,
+      "failed": "",
+      "globs": [
+        "pom.xml"
+      ],
+      "layer": "stack",
+      "module": "extractors/maven",
+      "name": "maven-modules",
+      "nodes": 1100,
+      "requires": [],
+      "unresolved": 0
+    },
+    {
+      "components": [
+        "fork-digit-core"
+      ],
+      "edges": 32,
+      "failed": "",
+      "globs": [
+        "package.json"
+      ],
+      "layer": "stack",
+      "module": "extractors/npm",
+      "name": "npm-modules",
+      "nodes": 33,
+      "requires": [],
+      "unresolved": 0
+    },
+    {
+      "components": [
+        "fork-digit-core"
+      ],
+      "edges": 44,
+      "failed": "",
+      "globs": [
+        "*.yaml",
+        "*.yml",
+        "*.json"
+      ],
+      "layer": "stack",
+      "module": "extractors/openapi",
+      "name": "openapi-specs",
+      "nodes": 58,
+      "requires": [],
+      "unresolved": 1
+    },
+    {
+      "components": [
+        "fork-digit-core"
+      ],
+      "edges": 40,
+      "failed": "",
+      "globs": [
+        "*.properties"
+      ],
+      "layer": "stack",
+      "module": "extractors/properties",
+      "name": "properties",
+      "nodes": 40,
+      "requires": [],
+      "unresolved": 2
+    },
+    {
+      "components": [
+        "fork-digit-core"
+      ],
+      "edges": 62,
+      "failed": "",
+      "globs": [
+        "V*__*.sql",
+        "U*__*.sql",
+        "R__*.sql",
+        "db/migration/*.sql",
+        "db/changelog/*.sql",
+        "migrations/*.sql",
+        "db/migrations/*.sql",
+        "[0-9][0-9]*_*.sql"
+      ],
+      "layer": "stack",
+      "module": "extractors/sqlmigrations",
+      "name": "sql-migrations",
+      "nodes": 98,
+      "requires": [],
+      "unresolved": 0
+    },
+    {
+      "components": [
+        "fork-digit-core"
+      ],
+      "edges": 376,
+      "failed": "",
+      "globs": [
+        "*Test.java",
+        "*Tests.java",
+        "*IT.java",
+        "*TestCase.java",
+        "src/test/*",
+        "*.test.js",
+        "*.spec.js",
+        "*.test.jsx",
+        "*.spec.jsx",
+        "*.test.ts",
+        "*.spec.ts",
+        "*.test.tsx",
+        "*.spec.tsx",
+        "test_*.py",
+        "*_test.py"
+      ],
+      "layer": "stack",
+      "module": "extractors/tests",
+      "name": "tests",
+      "nodes": 610,
+      "requires": [],
+      "unresolved": 0
+    },
+    {
+      "components": [],
+      "edges": 0,
+      "failed": "",
+      "globs": [
+        "*.py"
+      ],
+      "layer": "stack",
+      "module": "extractors/env_keys",
+      "name": "env-keys",
+      "nodes": 0,
+      "requires": [
+        "compose-services"
+      ],
+      "unresolved": 0
+    },
+    {
+      "components": [
+        "fork-digit-core"
+      ],
+      "edges": 9,
+      "failed": "",
+      "globs": [
+        "*.java"
+      ],
+      "layer": "stack",
+      "module": "extractors/kafka",
+      "name": "kafka-consumers",
+      "nodes": 18,
+      "requires": [
+        "properties"
+      ],
+      "unresolved": 0
+    },
+    {
+      "components": [
+        "fork-digit-core"
+      ],
+      "edges": 42,
+      "failed": "",
+      "globs": [
+        "*.java"
+      ],
+      "layer": "stack",
+      "module": "extractors/kafka",
+      "name": "kafka-producers",
+      "nodes": 84,
+      "requires": [
+        "properties"
+      ],
+      "unresolved": 27
+    },
+    {
+      "components": [
+        "fork-digit-core"
+      ],
+      "edges": 10,
+      "failed": "",
+      "globs": [
+        "*.java"
+      ],
+      "layer": "stack",
+      "module": "extractors/spring",
+      "name": "spring-call-concats",
+      "nodes": 20,
+      "requires": [
+        "properties"
+      ],
+      "unresolved": 10
+    },
+    {
+      "components": [
+        "fork-digit-core"
+      ],
+      "edges": 158,
+      "failed": "",
+      "globs": [
+        "*.java"
+      ],
+      "layer": "stack",
+      "module": "extractors/spring",
+      "name": "spring-controllers",
+      "nodes": 316,
+      "requires": [
+        "properties"
+      ],
+      "unresolved": 8
+    },
+    {
+      "components": [],
+      "edges": 0,
+      "failed": "",
+      "globs": [
+        "*.py"
+      ],
+      "layer": "stack",
+      "module": "extractors/http_calls",
+      "name": "http-calls",
+      "nodes": 0,
+      "requires": [
+        "compose-services",
+        "env-keys"
+      ],
+      "unresolved": 0
+    },
+    {
+      "components": [],
+      "edges": 0,
+      "failed": "",
+      "globs": [
+        "*.py"
+      ],
+      "layer": "stack",
+      "module": "extractors/kafka_python",
+      "name": "kafka-consumers-py",
+      "nodes": 0,
+      "requires": [
+        "compose-services",
+        "env-keys"
+      ],
+      "unresolved": 0
+    },
+    {
+      "components": [],
+      "edges": 0,
+      "failed": "",
+      "globs": [
+        "*.py"
+      ],
+      "layer": "stack",
+      "module": "extractors/kafka_python",
+      "name": "kafka-producers-py",
+      "nodes": 0,
+      "requires": [
+        "compose-services",
+        "env-keys"
+      ],
+      "unresolved": 0
+    },
+    {
+      "components": [
+        "fork-digit-core"
+      ],
+      "edges": 93,
+      "failed": "",
+      "globs": [
+        "*.properties"
+      ],
+      "layer": "stack",
+      "module": "extractors/spring",
+      "name": "spring-rest-calls",
+      "nodes": 186,
+      "requires": [
+        "properties",
+        "spring-call-concats"
+      ],
+      "unresolved": 90
+    }
+  ],
+  "links": [
+    {
+      "edges": 0,
+      "failed": "",
+      "layer": "link",
+      "module": "links/canonical",
+      "name": "mark-canonical",
+      "nodes": 0,
+      "requires": [],
+      "unresolved": 0
+    },
+    {
+      "edges": 0,
+      "failed": "",
+      "layer": "link",
+      "module": "links/generated",
+      "name": "mark-generated",
+      "nodes": 0,
+      "requires": [],
+      "unresolved": 0
+    },
+    {
+      "edges": 0,
+      "failed": "",
+      "layer": "link",
+      "module": "links/semantic",
+      "name": "mark-semantic",
+      "nodes": 0,
+      "requires": [],
+      "unresolved": 0
+    },
+    {
+      "edges": 23,
+      "failed": "",
+      "layer": "link",
+      "module": "links/specmatch",
+      "name": "spec-align",
+      "nodes": 0,
+      "requires": [],
+      "unresolved": 0
+    }
+  ],
+  "run_id": "8eccf5856286",
+  "schema_version": 1,
+  "status": "ok",
+  "totals": {
+    "components": 1,
+    "edges": 1450,
+    "nodes": 2576,
+    "unresolved": 138
+  },
+  "unresolved_patterns": [
+    {
+      "components": [
+        "fork-digit-core"
+      ],
+      "count": 90,
+      "extractor": "spring-rest-calls",
+      "graded": false,
+      "kind": "unpaired-host",
+      "pattern": "",
+      "sites": [
+        {
+          "component": "fork-digit-core",
+          "line": 61,
+          "source_file": "core-services/audit-service/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 71,
+          "source_file": "core-services/audit-service/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 100,
+          "source_file": "core-services/boundary-service/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 72,
+          "source_file": "core-services/egov-accesscontrol/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 5,
+          "source_file": "core-services/egov-accesscontrol/src/test/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 62,
+          "source_file": "core-services/egov-enc-service/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 58,
+          "source_file": "core-services/egov-filestore/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 62,
+          "source_file": "core-services/egov-filestore/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 87,
+          "source_file": "core-services/egov-filestore/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 26,
+          "source_file": "core-services/egov-idgen/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 27,
+          "source_file": "core-services/egov-idgen/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 34,
+          "source_file": "core-services/egov-idgen/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 97,
+          "source_file": "core-services/egov-indexer/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 134,
+          "source_file": "core-services/egov-indexer/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 36,
+          "source_file": "core-services/egov-localization/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 27,
+          "source_file": "core-services/egov-localization/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 5,
+          "source_file": "core-services/egov-localization/src/test/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 29,
+          "source_file": "core-services/egov-location/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 62,
+          "source_file": "core-services/egov-location/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 12,
+          "source_file": "core-services/egov-location/src/test/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 1,
+          "source_file": "core-services/egov-location/src/test/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 28,
+          "source_file": "core-services/egov-malware-detection/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 108,
+          "source_file": "core-services/egov-malware-detection/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 35,
+          "source_file": "core-services/egov-malware-detection/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 136,
+          "source_file": "core-services/egov-malware-detection/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 91,
+          "source_file": "core-services/egov-malware-detection/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 9,
+          "source_file": "core-services/egov-mdms-service/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 16,
+          "source_file": "core-services/egov-mdms-service/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 23,
+          "source_file": "core-services/egov-notification-mail/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 49,
+          "source_file": "core-services/egov-notification-mail/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 99,
+          "source_file": "core-services/egov-notification-sms/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 10,
+          "source_file": "core-services/egov-notification-sms/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 33,
+          "source_file": "core-services/egov-notification-sms/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 15,
+          "source_file": "core-services/egov-otp/src/test/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 6,
+          "source_file": "core-services/egov-otp/src/test/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 45,
+          "source_file": "core-services/egov-persister/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 63,
+          "source_file": "core-services/egov-persister/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 76,
+          "source_file": "core-services/egov-pg-service/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 77,
+          "source_file": "core-services/egov-pg-service/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 131,
+          "source_file": "core-services/egov-pg-service/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 114,
+          "source_file": "core-services/egov-pg-service/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 143,
+          "source_file": "core-services/egov-pg-service/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 85,
+          "source_file": "core-services/egov-pg-service/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 86,
+          "source_file": "core-services/egov-pg-service/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 99,
+          "source_file": "core-services/egov-pg-service/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 92,
+          "source_file": "core-services/egov-pg-service/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 55,
+          "source_file": "core-services/egov-url-shortening/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 72,
+          "source_file": "core-services/egov-url-shortening/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 6,
+          "source_file": "core-services/egov-url-shortening/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 98,
+          "source_file": "core-services/egov-user/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 99,
+          "source_file": "core-services/egov-user/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 25,
+          "source_file": "core-services/egov-user/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 48,
+          "source_file": "core-services/egov-user/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 6,
+          "source_file": "core-services/egov-user/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 29,
+          "source_file": "core-services/egov-user/src/test/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 46,
+          "source_file": "core-services/egov-user/src/test/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 2,
+          "source_file": "core-services/egov-user/src/test/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 55,
+          "source_file": "core-services/egov-workflow-v2/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 58,
+          "source_file": "core-services/egov-workflow-v2/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 59,
+          "source_file": "core-services/egov-workflow-v2/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 86,
+          "source_file": "core-services/egov-workflow-v2/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 26,
+          "source_file": "core-services/gateway/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 27,
+          "source_file": "core-services/gateway/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 22,
+          "source_file": "core-services/gateway/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 23,
+          "source_file": "core-services/gateway/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 60,
+          "source_file": "core-services/gateway/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 48,
+          "source_file": "core-services/gateway/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 2,
+          "source_file": "core-services/gateway/src/main/resources/routes.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 72,
+          "source_file": "core-services/gateway/src/main/resources/routes.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 79,
+          "source_file": "core-services/gateway/src/main/resources/routes.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 86,
+          "source_file": "core-services/gateway/src/main/resources/routes.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 93,
+          "source_file": "core-services/gateway/src/main/resources/routes.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 100,
+          "source_file": "core-services/gateway/src/main/resources/routes.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 107,
+          "source_file": "core-services/gateway/src/main/resources/routes.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 114,
+          "source_file": "core-services/gateway/src/main/resources/routes.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 121,
+          "source_file": "core-services/gateway/src/main/resources/routes.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 9,
+          "source_file": "core-services/gateway/src/main/resources/routes.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 16,
+          "source_file": "core-services/gateway/src/main/resources/routes.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 23,
+          "source_file": "core-services/gateway/src/main/resources/routes.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 30,
+          "source_file": "core-services/gateway/src/main/resources/routes.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 37,
+          "source_file": "core-services/gateway/src/main/resources/routes.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 44,
+          "source_file": "core-services/gateway/src/main/resources/routes.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 51,
+          "source_file": "core-services/gateway/src/main/resources/routes.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 58,
+          "source_file": "core-services/gateway/src/main/resources/routes.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 65,
+          "source_file": "core-services/gateway/src/main/resources/routes.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 15,
+          "source_file": "core-services/internal-gateway-scg/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 46,
+          "source_file": "core-services/mdms-v2/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 58,
+          "source_file": "core-services/service-request/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 39,
+          "source_file": "core-services/user-otp/src/main/resources/application.properties"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 88,
+          "source_file": "utilities/mdms-migration-toolkit/src/main/resources/application.properties"
+        }
+      ]
+    },
+    {
+      "components": [
+        "fork-digit-core"
+      ],
+      "count": 27,
+      "extractor": "kafka-producers",
+      "graded": false,
+      "kind": "unresolved-topic",
+      "pattern": "",
+      "sites": [
+        {
+          "component": "fork-digit-core",
+          "line": 50,
+          "source_file": "core-services/egov-indexer/src/main/java/org/egov/infra/indexer/controller/IndexerController.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 298,
+          "source_file": "core-services/egov-indexer/src/main/java/org/egov/infra/indexer/service/LegacyIndexService.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 303,
+          "source_file": "core-services/egov-indexer/src/main/java/org/egov/infra/indexer/service/LegacyIndexService.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 305,
+          "source_file": "core-services/egov-indexer/src/main/java/org/egov/infra/indexer/service/LegacyIndexService.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 237,
+          "source_file": "core-services/egov-indexer/src/main/java/org/egov/infra/indexer/service/ReindexService.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 778,
+          "source_file": "core-services/egov-indexer/src/main/java/org/egov/infra/indexer/util/IndexerUtils.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 793,
+          "source_file": "core-services/egov-indexer/src/main/java/org/egov/infra/indexer/util/IndexerUtils.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 27,
+          "source_file": "core-services/egov-pg-service/src/main/java/org/egov/pg/producer/Producer.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 97,
+          "source_file": "core-services/egov-pg-service/src/main/java/org/egov/pg/service/TransactionService.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 99,
+          "source_file": "core-services/egov-pg-service/src/main/java/org/egov/pg/service/TransactionService.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 169,
+          "source_file": "core-services/egov-pg-service/src/main/java/org/egov/pg/service/TransactionService.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 170,
+          "source_file": "core-services/egov-pg-service/src/main/java/org/egov/pg/service/TransactionService.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 95,
+          "source_file": "core-services/egov-pg-service/src/main/java/org/egov/pg/utils/NotificationUtil.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 29,
+          "source_file": "core-services/egov-workflow-v2/src/main/java/org/egov/wf/producer/Producer.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 68,
+          "source_file": "core-services/egov-workflow-v2/src/main/java/org/egov/wf/service/BusinessMasterService.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 92,
+          "source_file": "core-services/egov-workflow-v2/src/main/java/org/egov/wf/service/BusinessMasterService.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 102,
+          "source_file": "core-services/egov-workflow-v2/src/main/java/org/egov/wf/service/EscalationService.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 50,
+          "source_file": "core-services/egov-workflow-v2/src/main/java/org/egov/wf/service/StatusUpdateService.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 58,
+          "source_file": "core-services/egov-workflow-v2/src/main/java/org/egov/wf/service/V1/BusinessMasterServiceV1.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 82,
+          "source_file": "core-services/egov-workflow-v2/src/main/java/org/egov/wf/service/V1/BusinessMasterServiceV1.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 45,
+          "source_file": "core-services/gateway/src/main/java/com/example/gateway/utils/EventLoggerUtil.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 32,
+          "source_file": "core-services/libraries/tracer/src/main/java/org/egov/tracer/kafka/ErrorQueueProducer.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 36,
+          "source_file": "core-services/libraries/tracer/src/main/java/org/egov/tracer/kafka/ErrorQueueProducer.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 49,
+          "source_file": "core-services/libraries/tracer/src/main/java/org/egov/tracer/kafka/ErrorQueueProducer.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 53,
+          "source_file": "core-services/libraries/tracer/src/main/java/org/egov/tracer/kafka/ErrorQueueProducer.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 73,
+          "source_file": "core-services/user-otp/src/main/java/org/egov/persistence/repository/OtpEmailRepository.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 61,
+          "source_file": "core-services/user-otp/src/main/java/org/egov/persistence/repository/OtpSMSRepository.java"
+        }
+      ]
+    },
+    {
+      "components": [
+        "fork-digit-core"
+      ],
+      "count": 10,
+      "extractor": "spring-call-concats",
+      "graded": false,
+      "kind": "unpaired-host",
+      "pattern": "",
+      "sites": [
+        {
+          "component": "fork-digit-core",
+          "line": 126,
+          "source_file": "core-services/egov-indexer/src/main/java/org/egov/infra/indexer/service/IndexerService.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 174,
+          "source_file": "core-services/egov-indexer/src/main/java/org/egov/infra/indexer/service/IndexerService.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 112,
+          "source_file": "core-services/egov-indexer/src/main/java/org/egov/infra/indexer/service/LegacyIndexService.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 97,
+          "source_file": "core-services/egov-indexer/src/main/java/org/egov/infra/indexer/service/ReindexService.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 459,
+          "source_file": "core-services/egov-indexer/src/main/java/org/egov/infra/indexer/util/IndexerUtils.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 471,
+          "source_file": "core-services/egov-indexer/src/main/java/org/egov/infra/indexer/util/IndexerUtils.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 510,
+          "source_file": "core-services/egov-indexer/src/main/java/org/egov/infra/indexer/util/IndexerUtils.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 715,
+          "source_file": "core-services/egov-indexer/src/main/java/org/egov/infra/indexer/util/IndexerUtils.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 224,
+          "source_file": "core-services/egov-workflow-v2/src/main/java/org/egov/wf/service/MDMSService.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 95,
+          "source_file": "utilities/mdms-migration-toolkit/src/main/java/digit/service/MasterDataMigrationService.java"
+        }
+      ]
+    },
+    {
+      "components": [
+        "fork-digit-core"
+      ],
+      "count": 8,
+      "extractor": "spring-controllers",
+      "graded": false,
+      "kind": "missing-context-path",
+      "pattern": "",
+      "sites": [
+        {
+          "component": "fork-digit-core",
+          "line": 0,
+          "source_file": "core-services/egov-malware-detection/src/main/java/org/egov/malware/controller/HealthController.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 0,
+          "source_file": "core-services/egov-malware-detection/src/main/java/org/egov/malware/controller/ScanController.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 0,
+          "source_file": "core-services/egov-malware-detection/src/main/java/org/egov/malware/controller/TestController.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 0,
+          "source_file": "core-services/egov-user/src/main/java/org/egov/user/web/controller/LogoutController.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 0,
+          "source_file": "core-services/egov-user/src/main/java/org/egov/user/web/controller/PasswordController.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 0,
+          "source_file": "core-services/egov-user/src/main/java/org/egov/user/web/controller/UserController.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 0,
+          "source_file": "core-services/service-request/src/main/java/digit/web/controllers/ServiceController.java"
+        },
+        {
+          "component": "fork-digit-core",
+          "line": 0,
+          "source_file": "core-services/service-request/src/main/java/digit/web/controllers/ServiceDefinitionController.java"
+        }
+      ]
+    },
+    {
+      "components": [
+        "fork-digit-core"
+      ],
+      "count": 1,
+      "extractor": "openapi-specs",
+      "graded": false,
+      "kind": "spec-without-paths",
+      "pattern": "",
+      "sites": [
+        {
+          "component": "fork-digit-core",
+          "line": 0,
+          "source_file": "core-services/docs/common-contract.yml"
+        }
+      ]
+    },
+    {
+      "components": [
+        "fork-digit-core"
+      ],
+      "count": 1,
+      "extractor": "properties",
+      "graded": true,
+      "kind": "cross-scope-keys",
+      "pattern": "separate-directories",
+      "sites": [
+        {
+          "component": "fork-digit-core",
+          "line": 0,
+          "source_file": "core-services/egov-user/src/main/resources/application.properties"
+        }
+      ]
+    },
+    {
+      "components": [
+        "fork-digit-core"
+      ],
+      "count": 1,
+      "extractor": "properties",
+      "graded": true,
+      "kind": "key-conflict",
+      "pattern": "differing-values",
+      "sites": [
+        {
+          "component": "fork-digit-core",
+          "line": 2,
+          "source_file": "core-services/egov-location/src/main/resources/application.properties"
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "workspace": {
+    "config": "",
+    "inferred_from": "D:\\Egov\\fork-digit-core",
+    "name": "",
+    "profile": "",
+    "root": "D:\\Egov"
+  }
+}

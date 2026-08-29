@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "sdlc-graph": {
+      "command": "C:\\Users\\sumit\\.local\\bin\\uv.exe",
+      "args": [
+        "run",
+        "--project",
+        "D:\\sdlc-harness",
+        "--extra",
+        "serve",
+        "python",
+        "D:\\sdlc-harness\\tools\\graph\\mcp_server.py",
+        "--graph-dir",
+        "D:\\Egov\\fork-digit-core\\.sdlc\\graph",
+        "--target",
+        "D:\\Egov\\fork-digit-core"
+      ]
+    }
+  }
+}
