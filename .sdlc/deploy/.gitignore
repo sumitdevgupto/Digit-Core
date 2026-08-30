@@ -1,0 +1,5 @@
+# Runtime state of ONE machine's deployment, written by deploy.py beside itself.
+# Committing any of it would hand the next machine a pid that is not its own.
+service.pid
+service.log
+__pycache__/
