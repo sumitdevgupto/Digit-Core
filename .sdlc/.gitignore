@@ -14,3 +14,6 @@
 # Nothing here writes a credential - they live in the harness clone's .env and never under
 # .sdlc/. Ignored anyway: the cost of being wrong once is a secret in a public repository.
 .env
+
+__pycache__/
+*.pyc
