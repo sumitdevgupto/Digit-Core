@@ -1,0 +1,48 @@
+{
+  "at": "2026-08-29T17:08:52+00:00",
+  "baseline": {
+    "at": "2026-08-29T17:08:52Z",
+    "command": "",
+    "components": {
+      "fork-digit-core": {
+        "command": "",
+        "exit_code": null,
+        "known_failures": [],
+        "note": "fork-digit-core declares no test_command and the profile has no top-level one - P5 has nothing to compare against",
+        "ran": false,
+        "seconds": null,
+        "source": "",
+        "tests": null
+      }
+    },
+    "exit_code": null,
+    "note": "no test_command in .sdlc/profile.yml - P5 has nothing to compare against until one is set",
+    "ran": false,
+    "schema": 1,
+    "seconds": null,
+    "tests": null
+  },
+  "body_chars": 870,
+  "duplicates": [],
+  "fields": {
+    "kind": "defect"
+  },
+  "injection_flags": [],
+  "kind": "defect",
+  "run_id": "20260829-170852-5952ea",
+  "schema_version": 1,
+  "source": {
+    "kind": "file",
+    "name": "C:\\Users\\sumit\\AppData\\Local\\Temp\\claude\\D--sdlc-harness\\eb85812c-e2a4-44d0-9ae7-beca058ea960\\scratchpad\\spec3.md"
+  },
+  "spec_chars": 957,
+  "spec_sha256": "sha256:cb4a5db067cc3cc5bb17400e44b11d1e6a88d56b833dc5f7f9fc1c94bba6e057",
+  "title": "the url-shortening ObjectMapper test asserts Jackson's internals",
+  "tree": {
+    "clean": true,
+    "dirty_files": 0,
+    "note": "",
+    "workspace": false
+  },
+  "tree_override": false
+}

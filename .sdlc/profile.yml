@@ -120,7 +120,10 @@ review_suppress: []
 # ── Quality / build / deploy (blank string = step skipped) ─────────────────────
 lint_command: ""
 build_command: ""
-deploy_command: ""      # blank = no deploy phase; cost-incurring deploys always re-confirmed
+deploy_command: "python .sdlc/deploy/deploy.py"   # rebuilds the artifact and replaces
+                                                 #   the running process, then waits for
+                                                 #   health - a config change is only
+                                                 #   deployed once new bytes are serving
 
 # ── Release (blank = step skipped) ────────────────────────────────────────────
 release:
