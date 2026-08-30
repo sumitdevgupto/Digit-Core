@@ -1,0 +1,41 @@
+{
+  "at": "2026-08-30T03:18:15+00:00",
+  "cut": true,
+  "level": "release",
+  "notes": "# cut release 2.9.3 of the url-shortening service\n\nOne requirement run, `20260830-031808-1eed9d`.\n\n## What the run recorded\n\n- `00-intake.json`\n- `00-intake.md`\n\n## Gates taken\n\n- (none recorded)\n\n*Drafted from the run's own artifacts. A human approves it by merging; nothing here was published.*\n",
+  "ran": 3,
+  "run": "20260830-031808-1eed9d",
+  "schema_version": 1,
+  "skipped": 0,
+  "steps": [
+    {
+      "command": "python .sdlc/release/cut.py version release",
+      "exit_code": 0,
+      "seconds": 0.1,
+      "source": "declared",
+      "stderr": "",
+      "stdout": "2.9.3\n",
+      "step": "version"
+    },
+    {
+      "command": "python .sdlc/release/cut.py changelog 2.9.3",
+      "exit_code": 0,
+      "seconds": 0.2,
+      "source": "declared",
+      "stderr": "",
+      "stdout": "wrote CHANGELOG.md: 200 commit(s) since the beginning\n",
+      "step": "changelog"
+    },
+    {
+      "command": "git tag -a 2.9.3 -m \"cut release 2.9.3 of the url-shortening service\"",
+      "exit_code": 0,
+      "seconds": 0.1,
+      "source": "default",
+      "stderr": "",
+      "stdout": "",
+      "step": "tag"
+    }
+  ],
+  "version": "2.9.3",
+  "where": "D:\\Egov\\fork-digit-core"
+}

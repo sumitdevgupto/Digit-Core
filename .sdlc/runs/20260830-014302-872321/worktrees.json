@@ -1,0 +1,17 @@
+{
+  "components": {
+    "fork-digit-core": {
+      "at": "2026-08-30T01:43:15+00:00",
+      "base": "7cb8cb7b46f7f0879a2b8f12be82dc724d6b8cab",
+      "branch": "sdlc/20260830-014302-872321",
+      "home": "D:\\Egov\\fork-digit-core\\.sdlc-worktrees\\20260830-014302-872321\\fork-digit-core",
+      "mode": "worktree",
+      "path": ".",
+      "pattern": "sdlc/<run-id>",
+      "role": "authoritative",
+      "why": ""
+    }
+  },
+  "run_id": "20260830-014302-872321",
+  "schema_version": 1
+}

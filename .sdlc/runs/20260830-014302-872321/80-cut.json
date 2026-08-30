@@ -1,0 +1,37 @@
+{
+  "at": "2026-08-30T03:17:10+00:00",
+  "cut": false,
+  "level": "release",
+  "notes": "# raise the kafka consumer session timeout for url-shortening\n\nOne deploy-change run, `20260830-014302-872321`.\n\n## What the run recorded\n\n- `00-intake.json`\n- `00-intake.md`\n- `90-deploy.md`\n\n## Gates taken\n\n- G5 approved by 65126440+sumitgupto@users.noreply.github.com (2026-08-30T01:45:45+00:00)\n\n*Drafted from the run's own artifacts. A human approves it by merging; nothing here was published.*\n",
+  "ran": 3,
+  "run": "20260830-014302-872321",
+  "schema_version": 1,
+  "skipped": 0,
+  "steps": [
+    {
+      "command": "python .sdlc/release/cut.py version release",
+      "exit_code": 2,
+      "seconds": 0.1,
+      "source": "declared",
+      "stderr": "C:\\Users\\sumit\\AppData\\Local\\Programs\\Python\\Python312\\python.exe: can't open file 'D:\\\\Egov\\\\fork-digit-core\\\\.sdlc-worktrees\\\\20260830-014302-872321\\\\fork-digit-core\\\\.sdlc\\\\release\\\\cut.py': [Errno 2] No such file or directory\n",
+      "stdout": "",
+      "step": "version"
+    },
+    {
+      "command": "python .sdlc/release/cut.py changelog {version}",
+      "exit_code": null,
+      "source": "declared",
+      "step": "changelog",
+      "why": "no version could be determined, so there is nothing to name - the step did not run"
+    },
+    {
+      "command": "git tag -a {version} -m \"{title}\"",
+      "exit_code": null,
+      "source": "default",
+      "step": "tag",
+      "why": "no version could be determined, so there is nothing to name - the step did not run"
+    }
+  ],
+  "version": "",
+  "where": "D:\\Egov\\fork-digit-core\\.sdlc-worktrees\\20260830-014302-872321\\fork-digit-core"
+}

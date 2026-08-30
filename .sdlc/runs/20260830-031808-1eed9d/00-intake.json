@@ -1,0 +1,46 @@
+{
+  "at": "2026-08-30T03:18:08+00:00",
+  "baseline": {
+    "at": "2026-08-30T03:18:08Z",
+    "command": "",
+    "components": {
+      "fork-digit-core": {
+        "command": "",
+        "exit_code": null,
+        "known_failures": [],
+        "note": "fork-digit-core declares no test_command and the profile has no top-level one - P5 has nothing to compare against",
+        "ran": false,
+        "seconds": null,
+        "source": "",
+        "tests": null
+      }
+    },
+    "exit_code": null,
+    "note": "no test_command in .sdlc/profile.yml - P5 has nothing to compare against until one is set",
+    "ran": false,
+    "schema": 1,
+    "seconds": null,
+    "tests": null
+  },
+  "body_chars": 642,
+  "duplicates": [],
+  "fields": {},
+  "injection_flags": [],
+  "kind": "requirement",
+  "run_id": "20260830-031808-1eed9d",
+  "schema_version": 1,
+  "source": {
+    "kind": "file",
+    "name": "C:\\Users\\sumit\\AppData\\Local\\Temp\\claude\\D--sdlc-harness\\eb85812c-e2a4-44d0-9ae7-beca058ea960\\scratchpad\\release-spec.md"
+  },
+  "spec_chars": 698,
+  "spec_sha256": "sha256:80f3c01dc7399732cf7eacb54028a1f17a977b05a89aabc198a3806ecd2f51ce",
+  "title": "cut release 2.9.3 of the url-shortening service",
+  "tree": {
+    "clean": true,
+    "dirty_files": 0,
+    "note": "",
+    "workspace": false
+  },
+  "tree_override": false
+}

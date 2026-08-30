@@ -1,0 +1,31 @@
+{
+  "at": "2026-08-30T02:41:40+00:00",
+  "defects_already_open": [
+    "20260830-024123-8fe6c4"
+  ],
+  "defects_filed": [],
+  "defects_refused": [],
+  "deploy": {
+    "at": "2026-08-30T01:54:23+00:00",
+    "command": "python .sdlc/deploy/deploy.py",
+    "where": "D:\\Egov\\fork-digit-core\\.sdlc-worktrees\\20260830-014302-872321\\fork-digit-core"
+  },
+  "failed": 0,
+  "passed": 0,
+  "probes": [
+    {
+      "at": "2026-08-30T02:41:36+00:00",
+      "detail": "no answer: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>",
+      "result": "unreachable",
+      "seconds": 4.17,
+      "status": null,
+      "url": "http://localhost:8091/egov-url-shortening/actuator/health"
+    }
+  ],
+  "rollback": "## Rollback proposal\n\n**Proposed, not run.** Rolling back is as much a change to a live system as rolling forward, and it takes the same gates.\n\n| | |\n|---|---|\n| Revert on | `sdlc/20260830-014302-872321` |\n| Back to | `7cb8cb7b46f7f0879a2b8f12be82dc724d6b8cab` |\n| Then re-run | `python .sdlc/deploy/deploy.py` |\n| From | `D:\\Egov\\fork-digit-core\\.sdlc-worktrees\\20260830-014302-872321\\fork-digit-core` |\n\nThe rollback path is the deploy path, which is the property worth having: an undo that uses different machinery is an undo nobody has tested.\n\n**What this does NOT cover.** A deploy changes something outside the repository, and this proposal only names the repository half. Any data written, any schema migrated and anything a downstream system already consumed is outside what reverting a commit undoes, and whoever takes this decision has to say what happens to it.\n",
+  "rollback_proposed": true,
+  "run": "20260830-014302-872321",
+  "schema_version": 1,
+  "unreachable": 1,
+  "verdict": "fail"
+}

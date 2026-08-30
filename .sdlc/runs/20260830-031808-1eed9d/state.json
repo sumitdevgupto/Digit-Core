@@ -1,0 +1,35 @@
+{
+  "artifacts": {
+    "00-intake.json": "sha256:7ba7b3385824f0ebaeff285e1dc79a5cba59ba6e72ea505b22aef89d40ab08bf",
+    "00-intake.md": "sha256:3610b5ef232d3fc6d97fe998b7a4af24a003e3a0c087567c0b02f5ed3777af76"
+  },
+  "created_at": "2026-08-30T03:18:08+00:00",
+  "harness_version": "a976213efb191d9885690bdef730f85be2bd3658",
+  "history": [
+    {
+      "at": "2026-08-30T03:18:08+00:00",
+      "note": "run opened",
+      "phase": "P0",
+      "status": "running"
+    },
+    {
+      "at": "2026-08-30T03:18:08+00:00",
+      "note": "intake normalized and recorded",
+      "phase": "P0",
+      "status": "running"
+    },
+    {
+      "at": "2026-08-30T03:18:15+00:00",
+      "note": "release cut",
+      "phase": "P8",
+      "status": "running"
+    }
+  ],
+  "kind": "requirement",
+  "phase": "P8",
+  "run_id": "20260830-031808-1eed9d",
+  "schema_version": 1,
+  "status": "running",
+  "title": "cut release 2.9.3 of the url-shortening service",
+  "updated_at": "2026-08-30T03:18:15+00:00"
+}

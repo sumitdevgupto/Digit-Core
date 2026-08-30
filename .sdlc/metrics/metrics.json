@@ -1,0 +1,131 @@
+{
+  "debt": {
+    "by_source": {
+      "value": {}
+    },
+    "declared": {
+      "value": 0
+    },
+    "outstanding": {
+      "value": 0
+    }
+  },
+  "delivery": {
+    "commits": {
+      "value": 281
+    },
+    "time_to_merge_ready_s": {
+      "value": null,
+      "why": "no run has a recorded G4 approval, so nothing has reached merge-ready"
+    }
+  },
+  "dora": {
+    "change_failure_rate": {
+      "value": null,
+      "why": "1 run(s) reached a deploy phase and the measure is not implemented yet - the premise now holds, so this is work rather than an absence"
+    },
+    "deployment_frequency": {
+      "value": null,
+      "why": "1 run(s) reached a deploy phase and the measure is not implemented yet - the premise now holds, so this is work rather than an absence"
+    },
+    "deploys_recorded": {
+      "value": 1
+    },
+    "lead_time_for_changes": {
+      "value": null,
+      "why": "1 run(s) reached a deploy phase and the measure is not implemented yet - the premise now holds, so this is work rather than an absence"
+    },
+    "time_to_restore_service": {
+      "value": null,
+      "why": "1 run(s) reached a deploy phase and the measure is not implemented yet - the premise now holds, so this is work rather than an absence"
+    }
+  },
+  "gates": {
+    "approvals": {
+      "value": 1
+    },
+    "by_gate": {
+      "value": {
+        "G5": 1
+      }
+    },
+    "by_verdict": {
+      "value": {
+        "approve": 1
+      }
+    },
+    "forced": {
+      "value": 0
+    },
+    "forced_advances": {
+      "value": 0
+    },
+    "re_taken": {
+      "value": {}
+    }
+  },
+  "learning": {
+    "applied": {
+      "value": 0
+    },
+    "standing": {
+      "value": 0
+    },
+    "undone": {
+      "value": 0
+    }
+  },
+  "review": {
+    "abandoned": {
+      "value": 0
+    },
+    "findings_by_disposition": {
+      "value": {}
+    },
+    "median_duration_s": {
+      "value": null,
+      "why": "no completed review session records a duration, so there is no median to take"
+    },
+    "sessions": {
+      "value": 0
+    }
+  },
+  "runs": {
+    "by_kind": {
+      "value": {
+        "defect": 1,
+        "deploy-change": 1
+      }
+    },
+    "by_phase": {
+      "value": {
+        "P0": 1,
+        "P9": 1
+      }
+    },
+    "by_status": {
+      "value": {
+        "running": 2
+      }
+    },
+    "closed": {
+      "value": 0
+    },
+    "open": {
+      "value": 2
+    },
+    "total": {
+      "value": 2
+    }
+  },
+  "schema_version": 1,
+  "unmeasured": [
+    "delivery.time_to_merge_ready_s: no run has a recorded G4 approval, so nothing has reached merge-ready",
+    "dora.change_failure_rate: 1 run(s) reached a deploy phase and the measure is not implemented yet - the premise now holds, so this is work rather than an absence",
+    "dora.deployment_frequency: 1 run(s) reached a deploy phase and the measure is not implemented yet - the premise now holds, so this is work rather than an absence",
+    "dora.lead_time_for_changes: 1 run(s) reached a deploy phase and the measure is not implemented yet - the premise now holds, so this is work rather than an absence",
+    "dora.time_to_restore_service: 1 run(s) reached a deploy phase and the measure is not implemented yet - the premise now holds, so this is work rather than an absence",
+    "review.median_duration_s: no completed review session records a duration, so there is no median to take"
+  ],
+  "unreadable": {}
+}

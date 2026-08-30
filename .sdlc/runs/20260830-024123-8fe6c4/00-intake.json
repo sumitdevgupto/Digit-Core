@@ -1,0 +1,48 @@
+{
+  "at": "2026-08-30T02:41:23+00:00",
+  "baseline": {
+    "at": "2026-08-30T02:41:23Z",
+    "command": "",
+    "components": {
+      "fork-digit-core": {
+        "command": "",
+        "exit_code": null,
+        "known_failures": [],
+        "note": "fork-digit-core declares no test_command and the profile has no top-level one - P5 has nothing to compare against",
+        "ran": false,
+        "seconds": null,
+        "source": "",
+        "tests": null
+      }
+    },
+    "exit_code": null,
+    "note": "no test_command in .sdlc/profile.yml - P5 has nothing to compare against until one is set",
+    "ran": false,
+    "schema": 1,
+    "seconds": null,
+    "tests": null
+  },
+  "body_chars": 549,
+  "duplicates": [],
+  "fields": {
+    "kind": "defect"
+  },
+  "injection_flags": [],
+  "kind": "defect",
+  "run_id": "20260830-024123-8fe6c4",
+  "schema_version": 1,
+  "source": {
+    "kind": "probe",
+    "name": "http://localhost:8091/egov-url-shortening/actuator/health"
+  },
+  "spec_chars": 656,
+  "spec_sha256": "sha256:5b45b7e4c5c0ca494a0a9ce889cfad03003b6f41260659c892746bcfc5b59f39",
+  "title": "post-deploy probe failure: http://localhost:8091/egov-url-shortening/actuator/health",
+  "tree": {
+    "clean": true,
+    "dirty_files": 0,
+    "note": "",
+    "workspace": false
+  },
+  "tree_override": false
+}

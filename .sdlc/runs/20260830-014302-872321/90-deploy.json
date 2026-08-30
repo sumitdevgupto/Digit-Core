@@ -1,0 +1,14 @@
+{
+  "approved_by": "65126440+sumitgupto@users.noreply.github.com",
+  "at": "2026-08-30T01:54:23+00:00",
+  "command": "python .sdlc/deploy/deploy.py",
+  "command_source": "top-level",
+  "deployed": true,
+  "exit_code": 0,
+  "run": "20260830-014302-872321",
+  "schema_version": 1,
+  "seconds": 13.4,
+  "stderr": "",
+  "stdout": "build: packaging the service\nbuild: egov-url-shortening-2.9.3-SNAPSHOT.jar\nstop: nothing recorded as running\nstart: pid 22536\nhealth: UP after 8s\ndeploy: ok\n",
+  "where": "D:\\Egov\\fork-digit-core\\.sdlc-worktrees\\20260830-014302-872321\\fork-digit-core"
+}

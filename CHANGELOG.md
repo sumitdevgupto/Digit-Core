@@ -1,0 +1,205 @@
+## 2.9.3
+
+First tagged release.
+
+- chore(sdlc): ignore bytecode under .sdlc
+- chore(sdlc): declare the release cut
+- chore(deploy): ignore this machine's runtime state
+- chore(sdlc): declare the post-deploy health probe
+- fix(deploy): stop what is serving, and prove which process answered
+- chore(sdlc): declare the local deploy runtime and command
+- chore: install SDLC harness
+- fix: resolve MDMS countryCode consistently in egov-user and user-otp (#1401)
+- Add count API to mdms-v2 service (#1405)
+- Mobile number and country code validation driven from mdms (#967)
+- Extract locale from request and use it for localisation instead of using hardcoded locale (#1056)
+- Add notify-spi build configuration (#1353)
+- fix(workflow): derive state tenant dynamically instead of using hardcoded config (#1043)
+- Revert "chore: Update Scorecard workflow configuration (#1339)" (#1340)
+- chore: Update Scorecard workflow configuration (#1339)
+- Removed deprecated modules (#1338)
+- Security patch (#1333)
+- Add workflow_dispatch trigger to scorecard.yml (#1331)
+- chore: Change branch for push trigger to 'security-patch' (#1329)
+- Fixed central instance schema name and topics resolution (#1328)
+- Security patch (#1312)
+- Bump org.postgresql:postgresql (#1298)
+- Update pom.xml (#1307)
+- fix(security): migrate Babel 6 → Babel 7 to close CVE-2023-45133 (#1306)
+- Bump org.postgresql:postgresql in /core-services/egov-malware-detection (#1299)
+- fix(security): close 34 Dependabot alerts in pdf-service (#1305)
+- Pdf service security patch (#1303)
+- Harden build workflow input handling (#1293)
+- Revert "chore: add PAT to read branch protection rules (#1292)" (#1294)
+- chore: add PAT to read branch protection rules (#1292)
+- Added dependabot config yaml (#1291)
+- removed deprecated module (#1290)
+- chore: remove failing  workflow actions (#1289)
+- added permissions in workflow yaml (#1288)
+- Removed target folder (#1287)
+- Add Scorecard workflow for supply-chain security (#1286)
+- Patched postgres dependency (#1282)
+- Removed deprecated modules (#1279)
+-  Dependency Upgrades (#1267)
+- 2.9.4 malware detection master (#1001)
+- Delete .github/dependabot.yml (#1236)
+- Dependabot config (#1233)
+- Added dependabot.yml (#1058)
+- Update maven-java8 Dockerfile to use mirrored egovio base images
+- Update Dockerfile to use mirrored egovio base images
+- Update migrate.sh
+- Update migrate.sh
+- Update Dockerfile
+- Update migrate.sh
+- Updated db Dockerfile to support arm builds
+- Update build.yaml
+- Updated build.yaml to support pdf svc db build
+- Pdf service multi arch changes (#1028)
+- [FIX] Restrict active field update in profile/_update API (#997)
+- Refactor mobile validation for generic MDMS schema (UserValidation.ge… (#975)
+- Added changes to remove sql vulnerability Issue (#948)
+- updated docker runtime
+- updated docker file runtime stage
+- added client (#946)
+- [Add] mobile validation from master data (#917)
+- Create osv-scanner-pr.yml for vulnability scan (#906)
+- Initial Draft (#905)
+- Security md (#898)
+- Readme update (#877)
+- Update pom.xml (#870)
+- Update pom.xml (#869)
+- Update pom.xml (#868)
+- Update pom.xml (#867)
+- Update pom.xml (#851)
+- Create pom.xml (#849)
+- Rename service-delivery-studio to service-delivery-studio.yml (#844)
+- Create service-delivery-studio (#843)
+- Update sonarbuild.yaml (#839)
+- Create sonarbuild.yaml (#838)
+- Create local-governance.yml (#836)
+- Update build.yaml (#816)
+- Create TERMS.md (#805)
+- enable parallel jobs for multiarch builds for faster build time (#795)
+- added script for parsing build-config.yaml (#757)
+- Fix test failures due to MdmsFetcher calls in @PostConstruct by injecting early stubbed mock (#756)
+- Updated Changelog in New open telemetry (#752)
+- Modified EscalationRepositoryTest class to include WorkflowUtil bean. (#751)
+- added open telemetry (#748)
+- Update sandbox.yml (#738)
+- Add business-services folder and new service to workflow inputs (#735)
+- Update build.yaml (#734)
+- Update sandbox.yml (#732)
+- Create sandbox.yml (#730)
+- Adding drop downs while triggering githubactions (#727)
+- updating workflows action flow to pick from master and create images from all the branches (#718)
+- adding githubactions workflow file (#715)
+- Added keycloak build config (#714)
+- Vault build config (#677)
+- build config for vault encryption service (#676)
+- Updated mdms-v2 build-config (#654)
+- Renamed MDMS-v2 to mdms-v2 (#653)
+- Updated MDMS-v2 path in build-config.yml (#651)
+- Fixed overridden filed name value (#633)
+- Create funding-manifest-urls (#623)
+- updated test cases mdms host
+- Update build-config.yml (#577)
+- Update migrate.sh (#569)
+- 2.9-LTS merge (#552)
+- Update CODEOWNERS (#548)
+- Update build-config.yml (#526)
+- Update build-config.yml (#525)
+- Update build-config.yml (#523)
+- Fixed capital letters in tenant management (#513)
+- Added build config for tenant Mangement service (#512)
+- Updated table name in EscalationQueryBuilder.java (#411)
+- Vc UI config (#451)
+- Update build-config.yml for im-services-analytics (#443)
+- Update build-config.yml
+- Update build-config.yml
+- Modified birth-service build config (#435)
+- birth-registration-build (#434)
+- Vc UI config (#430)
+- qr scanner ui config added (#428)
+- Updated table name EscalationQueryBuilderTest.java (#412)
+- Sunbird config (#387)
+- sunbird credential service config (#368)
+- Update build-config.yml (#329)
+- Update birth-registration-service-stage-4-postman-collection.json (#328)
+- Update birth-registration-api-spec.yaml (#327)
+- Updated build-config.yml for egov-user-event (#326)
+- Added build-config for internal-gateway-scg (#322)
+- [core-2.9-lts] Added build config for spring cloud gateway (#318)
+- Update build-config.yml (#317)
+- [core-2.9-lts] Added build config for gateway-k8-discovery (#316)
+- [core-2.9-lts] Added build config for gateway (#315)
+- [CORE-2.9-LTS] fix image name in PGR-service in build config (#308)
+- [CORE-2.9-LTS] Added PGR-service in build config (#307)
+- [CORE-2.9-LTS] Added build config of mdms-client (#305)
+- Revert "Update Flyway version in Dockerfile"
+- Revert "Update Flyway version in Dockerfile"
+- Revert "Update Dockerfile"
+- Update Dockerfile
+- Update Flyway version in Dockerfile
+- Update Flyway version in Dockerfile
+- Build configuration for the AI chatbot (#290)
+- Update CODEOWNERS
+- #SM-3732 modified (#284)
+- Hotfix mandatory filed validation (#278)
+- Check if all mandatory fields are present in moduleSearchCriteria (#277)
+- #SM-3026 added wildcard query (#159)
+- [DPG-1948] boundary-service build config (#265)
+- Um 6399 pdf (#201)
+- UM-6517 updating amendment create document table query (#238)
+- UM-6445 indexer related changes for state dashboard (#236)
+- #UM-6444 added tenantid in header while api call (#205)
+- Adding fix for dashboard-analytics (#191)
+- #UM-6436 added added AMENDMENT business service name (#190)
+- Removed duplicate ApplicationProperties (#182)
+- Master upgrade versions central (#179)
+- added check for '.' before further splitting tenantId and changed if-else structure (#178)
+- Added support for string before $ in query params (#177)
+- Removed reference to parentlevel (#176)
+- User otp central instance related changes (#175)
+- Adding code to bypass validation for stakeholder flow (#174)
+- Inbox central instance fix (#172)
+- Enc centralinstance fix (#171)
+- Wf centralinstance fix (#170)
+- Fixed core platform repository's readme (#160)
+- Fixed typo in readme.md file (#158)
+- added the build config for Frontends, updated build-config.yml (#141)
+- [DPG-1684] Adding build pipeline for mdms-v2 (#136)
+- updated build pipeline path (#135)
+- FOnts updated (#133)
+- PFM-3301 : Update index.js (#85)
+- updated changelog and pom for hrms (#134)
+- Update CHANGELOG.md (#133)
+- updated changelog and pom for persister (#132)
+- Changed tenantid from params instead of headers (#122)
+- adding changes to core-platform (#131)
+- adding central instance compatibility to enc-client library (#130)
+- Added version update for pdf and filestore service (#110)
+- Added fromDate and toDate from search parameters. (#123)
+- [CORE-RELEASE] Adding dockerfile and migrate.sh file for service-request module (#121)
+- [CORE-RELEASE] Adding service request module and build config for service request module (#120)
+- Updated changelog in workflow and location services (#119)
+- Workflow controller TestCases Updated (#114)
+- Codegen upgrade to open api 3.0 (#117)
+- added changelog and version upgrades (#118)
+- Cherry pick localization fallback (#104)
+- Adding advanced developer guide to core-platform (#115)
+- Update CODEOWNERS (#116)
+- [CORE-RELEASE] Updated changelog and bumped version for workflow and inbox service
+- boundaryType Search filter added
+- [CORE-RELEASE] Updating dashboard analytics service
+- [CORE-RELEASE] Updated build path of new inbox
+- [CORE-RELEASE] Moving Inbox V2 enhancements to core platform accelarators
+- [DPG-1274] Adding leaf node correlationId enrichment and UPSERT as an operation type in audit service
+- wf-fix-Changed businessServiceRepository to businessServiceRepositoryV1 in BusinessUtilTest and TransitionServiceTest
+- wf-fix-Changed businessServiceRepository to businessServiceRepositoryV1 in BusinessUtil and TransitionService
+- [DPG-1227] Adding services common to build config
+- [CORE-RELEASE] Fixing workflow create bug in v2 business service API
+- [DPG-RELEASE] Changed isTenantStateLevel method logic
+- [CORE-RELEASE] Adding changes corresponding to addition of userId and consumerCode fields in create bill flow
+- moved to resource folder
+- Added comment and postman request containing localization messages
+
