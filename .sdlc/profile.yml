@@ -127,8 +127,8 @@ deploy_command: "python .sdlc/deploy/deploy.py"   # rebuilds the artifact and re
 
 # ── Release (blank = step skipped) ────────────────────────────────────────────
 release:
-  version_command: ""                    # e.g. "npm version {level}" / "mvn versions:set"
-  changelog_command: ""                  # e.g. "git cliff -o CHANGELOG.md"
+  version_command: "python .sdlc/release/cut.py version {level}"                    # e.g. "npm version {level}" / "mvn versions:set"
+  changelog_command: "python .sdlc/release/cut.py changelog {version}"                  # e.g. "git cliff -o CHANGELOG.md"
   tag_command: ""                         # blank = plain `git tag -a {version}`
   notes_from_run: true                    # draft release notes from the run's own artifacts
 
