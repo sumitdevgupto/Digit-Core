@@ -1,0 +1,6064 @@
+{
+  "schema_version": 1,
+  "scope": {
+    "components": [
+      "fork-digit-core"
+    ],
+    "mode": "components",
+    "target": "D:\\Egov\\fork-digit-core"
+  },
+  "sources": [
+    {
+      "diagnostics": [
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-vmq6-5m68-f53m",
+            "value": "GHSA-vmq6-5m68-f53m"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven ch.qos.logback:logback-classic 1.2.10 is affected by CVE-2023-6378, GHSA-vmq6-5m68-f53m (CVSS 7.1)",
+          "sca": {
+            "aliases": [
+              "CVE-2023-6378",
+              "GHSA-vmq6-5m68-f53m"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-vmq6-5m68-f53m"
+            ],
+            "package": "ch.qos.logback:logback-classic",
+            "version": "1.2.10"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-25qh-j22f-pwp8",
+            "value": "GHSA-25qh-j22f-pwp8"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven ch.qos.logback:logback-core 1.2.10 is affected by CVE-2025-11226, GHSA-25qh-j22f-pwp8 (CVSS 5.9)",
+          "sca": {
+            "aliases": [
+              "CVE-2025-11226",
+              "GHSA-25qh-j22f-pwp8"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-25qh-j22f-pwp8"
+            ],
+            "package": "ch.qos.logback:logback-core",
+            "version": "1.2.10"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-6v67-2wr5-gvf4",
+            "value": "GHSA-6v67-2wr5-gvf4"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven ch.qos.logback:logback-core 1.2.10 is affected by CVE-2024-12801, GHSA-6v67-2wr5-gvf4 (CVSS 2.4)",
+          "sca": {
+            "aliases": [
+              "CVE-2024-12801",
+              "GHSA-6v67-2wr5-gvf4"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-6v67-2wr5-gvf4"
+            ],
+            "package": "ch.qos.logback:logback-core",
+            "version": "1.2.10"
+          },
+          "severity": "INFO",
+          "severity_class": "low"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-jhq6-gfmj-v8fx",
+            "value": "GHSA-jhq6-gfmj-v8fx"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven ch.qos.logback:logback-core 1.2.10 is affected by CVE-2026-10532, GHSA-jhq6-gfmj-v8fx (CVSS 2.9)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-10532",
+              "GHSA-jhq6-gfmj-v8fx"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-jhq6-gfmj-v8fx"
+            ],
+            "package": "ch.qos.logback:logback-core",
+            "version": "1.2.10"
+          },
+          "severity": "INFO",
+          "severity_class": "low"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-p47f-322f-whfh",
+            "value": "GHSA-p47f-322f-whfh"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven ch.qos.logback:logback-core 1.2.10 is affected by CVE-2026-9828, GHSA-p47f-322f-whfh (CVSS 1.2)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-9828",
+              "GHSA-p47f-322f-whfh"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-p47f-322f-whfh"
+            ],
+            "package": "ch.qos.logback:logback-core",
+            "version": "1.2.10"
+          },
+          "severity": "INFO",
+          "severity_class": "low"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-pr98-23f8-jwxv",
+            "value": "GHSA-pr98-23f8-jwxv"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven ch.qos.logback:logback-core 1.2.10 is affected by CVE-2024-12798, GHSA-pr98-23f8-jwxv (CVSS 5.9)",
+          "sca": {
+            "aliases": [
+              "CVE-2024-12798",
+              "GHSA-pr98-23f8-jwxv"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-pr98-23f8-jwxv"
+            ],
+            "package": "ch.qos.logback:logback-core",
+            "version": "1.2.10"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-qqpg-mvqg-649v",
+            "value": "GHSA-qqpg-mvqg-649v"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven ch.qos.logback:logback-core 1.2.10 is affected by CVE-2026-1225, GHSA-qqpg-mvqg-649v (CVSS 1.8)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-1225",
+              "GHSA-qqpg-mvqg-649v"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-qqpg-mvqg-649v"
+            ],
+            "package": "ch.qos.logback:logback-core",
+            "version": "1.2.10"
+          },
+          "severity": "INFO",
+          "severity_class": "low"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-vmq6-5m68-f53m",
+            "value": "GHSA-vmq6-5m68-f53m"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven ch.qos.logback:logback-core 1.2.10 is affected by CVE-2023-6378, GHSA-vmq6-5m68-f53m (CVSS 7.1)",
+          "sca": {
+            "aliases": [
+              "CVE-2023-6378",
+              "GHSA-vmq6-5m68-f53m"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-vmq6-5m68-f53m"
+            ],
+            "package": "ch.qos.logback:logback-core",
+            "version": "1.2.10"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-h46c-h94j-95f3",
+            "value": "GHSA-h46c-h94j-95f3"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven com.fasterxml.jackson.core:jackson-core 2.14.0 is affected by CVE-2025-52999, GHSA-h46c-h94j-95f3 (CVSS 8.7)",
+          "sca": {
+            "aliases": [
+              "CVE-2025-52999",
+              "GHSA-h46c-h94j-95f3"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-h46c-h94j-95f3"
+            ],
+            "package": "com.fasterxml.jackson.core:jackson-core",
+            "version": "2.14.0"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-r7wm-3cxj-wff9",
+            "value": "GHSA-r7wm-3cxj-wff9"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven com.fasterxml.jackson.core:jackson-core 2.14.0 is affected by GHSA-r7wm-3cxj-wff9 (CVSS 8.7)",
+          "sca": {
+            "aliases": [
+              "GHSA-r7wm-3cxj-wff9"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-r7wm-3cxj-wff9"
+            ],
+            "package": "com.fasterxml.jackson.core:jackson-core",
+            "version": "2.14.0"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-5jmj-h7xm-6q6v",
+            "value": "GHSA-5jmj-h7xm-6q6v"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven com.fasterxml.jackson.core:jackson-databind 2.14.0 is affected by CVE-2026-54515, GHSA-5jmj-h7xm-6q6v (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-54515",
+              "GHSA-5jmj-h7xm-6q6v"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-5jmj-h7xm-6q6v"
+            ],
+            "package": "com.fasterxml.jackson.core:jackson-databind",
+            "version": "2.14.0"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-hgj6-7826-r7m5",
+            "value": "GHSA-hgj6-7826-r7m5"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven com.fasterxml.jackson.core:jackson-databind 2.14.0 is affected by CVE-2026-54514, GHSA-hgj6-7826-r7m5 (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-54514",
+              "GHSA-hgj6-7826-r7m5"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-hgj6-7826-r7m5"
+            ],
+            "package": "com.fasterxml.jackson.core:jackson-databind",
+            "version": "2.14.0"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j3rv-43j4-c7qm",
+            "value": "GHSA-j3rv-43j4-c7qm"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven com.fasterxml.jackson.core:jackson-databind 2.14.0 is affected by CVE-2026-54512, GHSA-j3rv-43j4-c7qm (CVSS 8.1)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-54512",
+              "GHSA-j3rv-43j4-c7qm"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j3rv-43j4-c7qm"
+            ],
+            "package": "com.fasterxml.jackson.core:jackson-databind",
+            "version": "2.14.0"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-rmj7-2vxq-3g9f",
+            "value": "GHSA-rmj7-2vxq-3g9f"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven com.fasterxml.jackson.core:jackson-databind 2.14.0 is affected by CVE-2026-54513, GHSA-rmj7-2vxq-3g9f (CVSS 8.1)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-54513",
+              "GHSA-rmj7-2vxq-3g9f"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-rmj7-2vxq-3g9f"
+            ],
+            "package": "com.fasterxml.jackson.core:jackson-databind",
+            "version": "2.14.0"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-r4gv-qr8j-p3pg",
+            "value": "GHSA-r4gv-qr8j-p3pg"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven com.github.jknack:handlebars 4.3.0 is affected by CVE-2026-55760, GHSA-r4gv-qr8j-p3pg (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-55760",
+              "GHSA-r4gv-qr8j-p3pg"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-r4gv-qr8j-p3pg"
+            ],
+            "package": "com.github.jknack:handlebars",
+            "version": "4.3.0"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-5mg8-w23w-74h3",
+            "value": "GHSA-5mg8-w23w-74h3"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven com.google.guava:guava 31.0.1-jre is affected by CVE-2020-8908, GHSA-5mg8-w23w-74h3, SNYK-JAVA-COMGOOGLEGUAVA-1015415 (CVSS 3.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2020-8908",
+              "GHSA-5mg8-w23w-74h3",
+              "SNYK-JAVA-COMGOOGLEGUAVA-1015415"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-5mg8-w23w-74h3"
+            ],
+            "package": "com.google.guava:guava",
+            "version": "31.0.1-jre"
+          },
+          "severity": "INFO",
+          "severity_class": "low"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-7g45-4rm6-3mm3",
+            "value": "GHSA-7g45-4rm6-3mm3"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven com.google.guava:guava 31.0.1-jre is affected by CVE-2023-2976, GHSA-7g45-4rm6-3mm3 (CVSS 5.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2023-2976",
+              "GHSA-7g45-4rm6-3mm3"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-7g45-4rm6-3mm3"
+            ],
+            "package": "com.google.guava:guava",
+            "version": "31.0.1-jre"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-78wr-2p64-hpwj",
+            "value": "GHSA-78wr-2p64-hpwj"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven commons-io:commons-io 2.11.0 is affected by CVE-2024-47554, GHSA-78wr-2p64-hpwj (CVSS 8.7)",
+          "sca": {
+            "aliases": [
+              "CVE-2024-47554",
+              "GHSA-78wr-2p64-hpwj"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-78wr-2p64-hpwj"
+            ],
+            "package": "commons-io:commons-io",
+            "version": "2.11.0"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j288-q9x7-2f5v",
+            "value": "GHSA-j288-q9x7-2f5v"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.apache.commons:commons-lang3 3.12.0 is affected by CVE-2025-48924, GHSA-j288-q9x7-2f5v (CVSS 6.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2025-48924",
+              "GHSA-j288-q9x7-2f5v"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j288-q9x7-2f5v"
+            ],
+            "package": "org.apache.commons:commons-lang3",
+            "version": "3.12.0"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-3vqj-43w4-2q58",
+            "value": "GHSA-3vqj-43w4-2q58"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.json:json 20210307 is affected by CVE-2022-45688, GHSA-3vqj-43w4-2q58 (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2022-45688",
+              "GHSA-3vqj-43w4-2q58"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-3vqj-43w4-2q58"
+            ],
+            "package": "org.json:json",
+            "version": "20210307"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-4jq9-2xhw-jpx7",
+            "value": "GHSA-4jq9-2xhw-jpx7"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.json:json 20210307 is affected by CVE-2023-5072, GHSA-4jq9-2xhw-jpx7 (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2023-5072",
+              "GHSA-4jq9-2xhw-jpx7"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-4jq9-2xhw-jpx7"
+            ],
+            "package": "org.json:json",
+            "version": "20210307"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-3w8q-xq97-5j7x",
+            "value": "GHSA-3w8q-xq97-5j7x"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.mozilla:rhino 1.7.7.2 is affected by CVE-2025-66453, GHSA-3w8q-xq97-5j7x (CVSS 2.7)",
+          "sca": {
+            "aliases": [
+              "CVE-2025-66453",
+              "GHSA-3w8q-xq97-5j7x"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-3w8q-xq97-5j7x"
+            ],
+            "package": "org.mozilla:rhino",
+            "version": "1.7.7.2"
+          },
+          "severity": "INFO",
+          "severity_class": "low"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-mjmj-j48q-9wg2",
+            "value": "GHSA-mjmj-j48q-9wg2"
+          },
+          "location": {
+            "path": "accelerators/codegen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.yaml:snakeyaml 1.33 is affected by CVE-2022-1471, GHSA-mjmj-j48q-9wg2 (CVSS 8.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2022-1471",
+              "GHSA-mjmj-j48q-9wg2"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-mjmj-j48q-9wg2"
+            ],
+            "package": "org.yaml:snakeyaml",
+            "version": "1.33"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2021-0064",
+            "value": "GO-2021-0064"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.mod",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go k8s.io/client-go 0.17.16 is affected by CVE-2020-8565, GHSA-8cfg-vx93-jvxw, GO-2021-0064 \u2014 no CVSS score recorded, so this is UNGRADED and holds the loop open",
+          "sca": {
+            "aliases": [
+              "CVE-2020-8565",
+              "GHSA-8cfg-vx93-jvxw",
+              "GO-2021-0064"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2021-0064"
+            ],
+            "package": "k8s.io/client-go",
+            "version": "0.17.16"
+          },
+          "severity": "WARNING",
+          "severity_class": ""
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2021-0053",
+            "value": "GO-2021-0053"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go github.com/gogo/protobuf 1.2.2-0.20190723190241-65acae22fc9d is affected by BIT-consul-2021-3121, BIT-protobuf-2021-3121, CVE-2021-3121, GHSA-c3h9-896r-86jm, GO-2021-0053 (CVSS 8.6)",
+          "sca": {
+            "aliases": [
+              "BIT-consul-2021-3121",
+              "BIT-protobuf-2021-3121",
+              "CVE-2021-3121",
+              "GHSA-c3h9-896r-86jm",
+              "GO-2021-0053"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2021-0053",
+              "GHSA-c3h9-896r-86jm"
+            ],
+            "package": "github.com/gogo/protobuf",
+            "version": "1.2.2-0.20190723190241-65acae22fc9d"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2020-0012",
+            "value": "GO-2020-0012"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2020-9283, GHSA-ffhg-7mh4-33c4, GO-2020-0012 (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2020-9283",
+              "GHSA-ffhg-7mh4-33c4",
+              "GO-2020-0012"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2020-0012",
+              "GHSA-ffhg-7mh4-33c4"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2021-0227",
+            "value": "GO-2021-0227"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2020-29652, GHSA-3vm4-22fp-5rfm, GO-2021-0227 (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2020-29652",
+              "GHSA-3vm4-22fp-5rfm",
+              "GO-2021-0227"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2021-0227",
+              "GHSA-3vm4-22fp-5rfm"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2021-0356",
+            "value": "GO-2021-0356"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2022-27191, GHSA-8c26-wmh5-6g9v, GO-2021-0356 (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2022-27191",
+              "GHSA-8c26-wmh5-6g9v",
+              "GO-2021-0356"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2021-0356",
+              "GHSA-8c26-wmh5-6g9v"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2022-0229",
+            "value": "GO-2022-0229"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by BIT-golang-2020-7919, CVE-2020-7919, GHSA-cjjc-xp8v-855w, GO-2022-0229 (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "BIT-golang-2020-7919",
+              "CVE-2020-7919",
+              "GHSA-cjjc-xp8v-855w",
+              "GO-2022-0229"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2022-0229",
+              "GHSA-cjjc-xp8v-855w"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2022-0968",
+            "value": "GO-2022-0968"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2021-43565, GHSA-gwc9-m7rh-j2ww, GO-2022-0968 (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2021-43565",
+              "GHSA-gwc9-m7rh-j2ww",
+              "GO-2022-0968"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2022-0968",
+              "GHSA-gwc9-m7rh-j2ww"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2023-2402",
+            "value": "GO-2023-2402"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2023-48795, GHSA-45x7-px36-x8w8, GO-2023-2402, PYSEC-2026-1758 (CVSS 5.9)",
+          "sca": {
+            "aliases": [
+              "CVE-2023-48795",
+              "GHSA-45x7-px36-x8w8",
+              "GO-2023-2402",
+              "PYSEC-2026-1758"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2023-2402",
+              "GHSA-45x7-px36-x8w8"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2024-2961",
+            "value": "GO-2024-2961"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2022-30636, GO-2024-2961 \u2014 no CVSS score recorded, so this is UNGRADED and holds the loop open",
+          "sca": {
+            "aliases": [
+              "CVE-2022-30636",
+              "GO-2024-2961"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2024-2961"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "WARNING",
+          "severity_class": ""
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2024-3321",
+            "value": "GO-2024-3321"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2024-45337, GHSA-v778-237x-gjrc, GO-2024-3321 (CVSS 9.1)",
+          "sca": {
+            "aliases": [
+              "CVE-2024-45337",
+              "GHSA-v778-237x-gjrc",
+              "GO-2024-3321"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2024-3321",
+              "GHSA-v778-237x-gjrc"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "ERROR",
+          "severity_class": "critical"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2025-3487",
+            "value": "GO-2025-3487"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2025-22869, GHSA-hcg3-q754-cr77, GO-2025-3487 (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2025-22869",
+              "GHSA-hcg3-q754-cr77",
+              "GO-2025-3487"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2025-3487",
+              "GHSA-hcg3-q754-cr77"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2025-4116",
+            "value": "GO-2025-4116"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2025-47913, GHSA-56w8-48fp-6mgv, GO-2025-4116 \u2014 no CVSS score recorded, so this is UNGRADED and holds the loop open",
+          "sca": {
+            "aliases": [
+              "CVE-2025-47913",
+              "GHSA-56w8-48fp-6mgv",
+              "GO-2025-4116"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2025-4116"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "WARNING",
+          "severity_class": ""
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2025-4134",
+            "value": "GO-2025-4134"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2025-58181, GHSA-j5w8-q4qc-rx2x, GO-2025-4134 (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2025-58181",
+              "GHSA-j5w8-q4qc-rx2x",
+              "GO-2025-4134"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2025-4134",
+              "GHSA-j5w8-q4qc-rx2x"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2025-4135",
+            "value": "GO-2025-4135"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2025-47914, GHSA-f6x5-jh6r-wrfv, GO-2025-4135 (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2025-47914",
+              "GHSA-f6x5-jh6r-wrfv",
+              "GO-2025-4135"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2025-4135",
+              "GHSA-f6x5-jh6r-wrfv"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5005",
+            "value": "GO-2026-5005"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2026-39833, GHSA-jppx-rxg9-jmrx, GO-2026-5005 (CVSS 9.1)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-39833",
+              "GHSA-jppx-rxg9-jmrx",
+              "GO-2026-5005"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5005",
+              "GHSA-jppx-rxg9-jmrx"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "ERROR",
+          "severity_class": "critical"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5006",
+            "value": "GO-2026-5006"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2026-39832, GHSA-f5wc-c3c7-36mc, GO-2026-5006 (CVSS 9.1)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-39832",
+              "GHSA-f5wc-c3c7-36mc",
+              "GO-2026-5006"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5006",
+              "GHSA-f5wc-c3c7-36mc"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "ERROR",
+          "severity_class": "critical"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5013",
+            "value": "GO-2026-5013"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2026-46597, GHSA-q4h4-gmj2-qvw2, GO-2026-5013 (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-46597",
+              "GHSA-q4h4-gmj2-qvw2",
+              "GO-2026-5013"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5013",
+              "GHSA-q4h4-gmj2-qvw2"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5014",
+            "value": "GO-2026-5014"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2026-39828, GHSA-45gg-vh54-h5m9, GO-2026-5014 (CVSS 6.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-39828",
+              "GHSA-45gg-vh54-h5m9",
+              "GO-2026-5014"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5014",
+              "GHSA-45gg-vh54-h5m9"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5015",
+            "value": "GO-2026-5015"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2026-39835, GHSA-78mq-xcr3-xm33, GO-2026-5015 (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-39835",
+              "GHSA-78mq-xcr3-xm33",
+              "GO-2026-5015"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5015",
+              "GHSA-78mq-xcr3-xm33"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5016",
+            "value": "GO-2026-5016"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2026-39827, GHSA-qpw4-5x99-6vjp, GO-2026-5016 (CVSS 6.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-39827",
+              "GHSA-qpw4-5x99-6vjp",
+              "GO-2026-5016"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5016",
+              "GHSA-qpw4-5x99-6vjp"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5017",
+            "value": "GO-2026-5017"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2026-39830, GHSA-vgwf-h737-ff37, GO-2026-5017 (CVSS 9.1)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-39830",
+              "GHSA-vgwf-h737-ff37",
+              "GO-2026-5017"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5017",
+              "GHSA-vgwf-h737-ff37"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "ERROR",
+          "severity_class": "critical"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5018",
+            "value": "GO-2026-5018"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2026-39829, GHSA-w879-237q-wc7r, GO-2026-5018 (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-39829",
+              "GHSA-w879-237q-wc7r",
+              "GO-2026-5018"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5018",
+              "GHSA-w879-237q-wc7r"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5019",
+            "value": "GO-2026-5019"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2026-39831, GHSA-89gr-r52h-f8rx, GO-2026-5019 (CVSS 9.1)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-39831",
+              "GHSA-89gr-r52h-f8rx",
+              "GO-2026-5019"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5019",
+              "GHSA-89gr-r52h-f8rx"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "ERROR",
+          "severity_class": "critical"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5020",
+            "value": "GO-2026-5020"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2026-39834, GHSA-rm3j-f69w-wqmq, GO-2026-5020 (CVSS 9.1)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-39834",
+              "GHSA-rm3j-f69w-wqmq",
+              "GO-2026-5020"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5020",
+              "GHSA-rm3j-f69w-wqmq"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "ERROR",
+          "severity_class": "critical"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5021",
+            "value": "GO-2026-5021"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2026-42508, GHSA-5cgq-3rg8-m6cv, GO-2026-5021 (CVSS 9.1)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-42508",
+              "GHSA-5cgq-3rg8-m6cv",
+              "GO-2026-5021"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5021",
+              "GHSA-5cgq-3rg8-m6cv"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "ERROR",
+          "severity_class": "critical"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5023",
+            "value": "GO-2026-5023"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2026-46595, GHSA-x527-x647-q7gg, GO-2026-5023 (CVSS 10.0)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-46595",
+              "GHSA-x527-x647-q7gg",
+              "GO-2026-5023"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5023",
+              "GHSA-x527-x647-q7gg"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "ERROR",
+          "severity_class": "critical"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5033",
+            "value": "GO-2026-5033"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2026-46598, GHSA-9m57-25v3-79x9, GO-2026-5033 (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-46598",
+              "GHSA-9m57-25v3-79x9",
+              "GO-2026-5033"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5033",
+              "GHSA-9m57-25v3-79x9"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5932",
+            "value": "GO-2026-5932"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by GO-2026-5932 \u2014 no CVSS score recorded, so this is UNGRADED and holds the loop open",
+          "sca": {
+            "aliases": [
+              "GO-2026-5932"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5932"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "WARNING",
+          "severity_class": ""
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-6303",
+            "value": "GO-2026-6303"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/crypto 0.0.0-20190820162420-60c769a6c586 is affected by CVE-2026-56854, GO-2026-6303 \u2014 no CVSS score recorded, so this is UNGRADED and holds the loop open",
+          "sca": {
+            "aliases": [
+              "CVE-2026-56854",
+              "GO-2026-6303"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-6303"
+            ],
+            "package": "golang.org/x/crypto",
+            "version": "0.0.0-20190820162420-60c769a6c586"
+          },
+          "severity": "WARNING",
+          "severity_class": ""
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2021-0238",
+            "value": "GO-2021-0238"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by BIT-golang-2021-33194, CVE-2021-33194, GHSA-83g2-8m93-v3w7, GO-2021-0238 (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "BIT-golang-2021-33194",
+              "CVE-2021-33194",
+              "GHSA-83g2-8m93-v3w7",
+              "GO-2021-0238"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2021-0238",
+              "GHSA-83g2-8m93-v3w7"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2022-0236",
+            "value": "GO-2022-0236"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by BIT-golang-2021-31525, CVE-2021-31525, GHSA-h86h-8ppg-mxmh, GO-2022-0236 (CVSS 5.9)",
+          "sca": {
+            "aliases": [
+              "BIT-golang-2021-31525",
+              "CVE-2021-31525",
+              "GHSA-h86h-8ppg-mxmh",
+              "GO-2022-0236"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2022-0236",
+              "GHSA-h86h-8ppg-mxmh"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2022-0288",
+            "value": "GO-2022-0288"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by BIT-golang-2021-44716, CVE-2021-44716, GHSA-vc3p-29h2-gpcp, GO-2022-0288 \u2014 no CVSS score recorded, so this is UNGRADED and holds the loop open",
+          "sca": {
+            "aliases": [
+              "BIT-golang-2021-44716",
+              "CVE-2021-44716",
+              "GHSA-vc3p-29h2-gpcp",
+              "GO-2022-0288"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2022-0288"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "WARNING",
+          "severity_class": ""
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2022-0969",
+            "value": "GO-2022-0969"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by BIT-golang-2022-27664, CVE-2022-27664, GHSA-69cg-p879-7622, GO-2022-0969 (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "BIT-golang-2022-27664",
+              "CVE-2022-27664",
+              "GHSA-69cg-p879-7622",
+              "GO-2022-0969"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2022-0969",
+              "GHSA-69cg-p879-7622"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2022-1144",
+            "value": "GO-2022-1144"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by BIT-golang-2022-41717, CVE-2022-41717, GHSA-xrjj-mj9h-534m, GO-2022-1144 (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "BIT-golang-2022-41717",
+              "CVE-2022-41717",
+              "GHSA-xrjj-mj9h-534m",
+              "GO-2022-1144"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2022-1144",
+              "GHSA-xrjj-mj9h-534m"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2023-1571",
+            "value": "GO-2023-1571"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by BIT-golang-2022-41723, CVE-2022-41723, GHSA-vvpx-j8f3-3w6h, GO-2023-1571 (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "BIT-golang-2022-41723",
+              "CVE-2022-41723",
+              "GHSA-vvpx-j8f3-3w6h",
+              "GO-2023-1571"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2023-1571",
+              "GHSA-vvpx-j8f3-3w6h"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2023-1988",
+            "value": "GO-2023-1988"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by CVE-2023-3978, GHSA-2wrh-6pvc-2jm9, GO-2023-1988 (CVSS 6.1)",
+          "sca": {
+            "aliases": [
+              "CVE-2023-3978",
+              "GHSA-2wrh-6pvc-2jm9",
+              "GO-2023-1988"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2023-1988",
+              "GHSA-2wrh-6pvc-2jm9"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2023-2102",
+            "value": "GO-2023-2102"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by BIT-golang-2023-39325, CVE-2023-39325, GHSA-4374-p667-p6c8, GO-2023-2102 (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "BIT-golang-2023-39325",
+              "CVE-2023-39325",
+              "GHSA-4374-p667-p6c8",
+              "GO-2023-2102"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2023-2102",
+              "GHSA-4374-p667-p6c8"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2024-2687",
+            "value": "GO-2024-2687"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by BIT-golang-2023-45288, CVE-2023-45288, GHSA-4v7x-pqxf-cx7m, GO-2024-2687 (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "BIT-golang-2023-45288",
+              "CVE-2023-45288",
+              "GHSA-4v7x-pqxf-cx7m",
+              "GO-2024-2687"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2024-2687",
+              "GHSA-4v7x-pqxf-cx7m"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2024-3333",
+            "value": "GO-2024-3333"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by CVE-2024-45338, GHSA-w32m-9786-jp63, GO-2024-3333 \u2014 no CVSS score recorded, so this is UNGRADED and holds the loop open",
+          "sca": {
+            "aliases": [
+              "CVE-2024-45338",
+              "GHSA-w32m-9786-jp63",
+              "GO-2024-3333"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2024-3333"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "WARNING",
+          "severity_class": ""
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2025-3503",
+            "value": "GO-2025-3503"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by CVE-2025-22870, GHSA-qxp5-gwg8-xv66, GO-2025-3503 (CVSS 4.4)",
+          "sca": {
+            "aliases": [
+              "CVE-2025-22870",
+              "GHSA-qxp5-gwg8-xv66",
+              "GO-2025-3503"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2025-3503",
+              "GHSA-qxp5-gwg8-xv66"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2025-3595",
+            "value": "GO-2025-3595"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by CVE-2025-22872, GHSA-vvgc-356p-c3xw, GO-2025-3595 (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2025-22872",
+              "GHSA-vvgc-356p-c3xw",
+              "GO-2025-3595"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2025-3595",
+              "GHSA-vvgc-356p-c3xw"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-4440",
+            "value": "GO-2026-4440"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by CVE-2025-47911, GHSA-w4gw-w5jq-g9jh, GO-2026-4440 \u2014 no CVSS score recorded, so this is UNGRADED and holds the loop open",
+          "sca": {
+            "aliases": [
+              "CVE-2025-47911",
+              "GHSA-w4gw-w5jq-g9jh",
+              "GO-2026-4440"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-4440"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "WARNING",
+          "severity_class": ""
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-4441",
+            "value": "GO-2026-4441"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by CVE-2025-58190, GO-2026-4441 \u2014 no CVSS score recorded, so this is UNGRADED and holds the loop open",
+          "sca": {
+            "aliases": [
+              "CVE-2025-58190",
+              "GO-2026-4441"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-4441"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "WARNING",
+          "severity_class": ""
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-4918",
+            "value": "GO-2026-4918"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by BIT-golang-2026-33814, CVE-2026-33814, GO-2026-4918 \u2014 no CVSS score recorded, so this is UNGRADED and holds the loop open",
+          "sca": {
+            "aliases": [
+              "BIT-golang-2026-33814",
+              "CVE-2026-33814",
+              "GO-2026-4918"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-4918"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "WARNING",
+          "severity_class": ""
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5025",
+            "value": "GO-2026-5025"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by CVE-2026-42506, GO-2026-5025 \u2014 no CVSS score recorded, so this is UNGRADED and holds the loop open",
+          "sca": {
+            "aliases": [
+              "CVE-2026-42506",
+              "GO-2026-5025"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5025"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "WARNING",
+          "severity_class": ""
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5026",
+            "value": "GO-2026-5026"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by CVE-2026-39821, GO-2026-5026 \u2014 no CVSS score recorded, so this is UNGRADED and holds the loop open",
+          "sca": {
+            "aliases": [
+              "CVE-2026-39821",
+              "GO-2026-5026"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5026"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "WARNING",
+          "severity_class": ""
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5027",
+            "value": "GO-2026-5027"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by CVE-2026-42502, GO-2026-5027 \u2014 no CVSS score recorded, so this is UNGRADED and holds the loop open",
+          "sca": {
+            "aliases": [
+              "CVE-2026-42502",
+              "GO-2026-5027"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5027"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "WARNING",
+          "severity_class": ""
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5028",
+            "value": "GO-2026-5028"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by CVE-2026-25680, GHSA-5cv4-jp36-h3mw, GO-2026-5028 (CVSS 6.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-25680",
+              "GHSA-5cv4-jp36-h3mw",
+              "GO-2026-5028"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5028",
+              "GHSA-5cv4-jp36-h3mw"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5029",
+            "value": "GO-2026-5029"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by CVE-2026-25681, GO-2026-5029 \u2014 no CVSS score recorded, so this is UNGRADED and holds the loop open",
+          "sca": {
+            "aliases": [
+              "CVE-2026-25681",
+              "GO-2026-5029"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5029"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "WARNING",
+          "severity_class": ""
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5030",
+            "value": "GO-2026-5030"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by CVE-2026-27136, GO-2026-5030 \u2014 no CVSS score recorded, so this is UNGRADED and holds the loop open",
+          "sca": {
+            "aliases": [
+              "CVE-2026-27136",
+              "GO-2026-5030"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5030"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "WARNING",
+          "severity_class": ""
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5942",
+            "value": "GO-2026-5942"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by BIT-golang-2026-46600, CVE-2026-46600, GO-2026-5942 \u2014 no CVSS score recorded, so this is UNGRADED and holds the loop open",
+          "sca": {
+            "aliases": [
+              "BIT-golang-2026-46600",
+              "CVE-2026-46600",
+              "GO-2026-5942"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5942"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "WARNING",
+          "severity_class": ""
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-qppj-fm5r-hxr3",
+            "value": "GHSA-qppj-fm5r-hxr3"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/net 0.0.0-20191004110552-13f9640d40b9 is affected by BIT-apisix-2023-44487, BIT-aspnet-core-2023-44487, BIT-contour-2023-44487, BIT-dotnet-2023-44487, BIT-dotnet-sdk-2023-44487, BIT-envoy-2023-44487, BIT-golang-2023-44487, BIT-jenkins-2023-44487, BIT-kong-2023-44487, BIT-nginx-2023-44487, BIT-nginx-gateway-2023-44487, BIT-node-2023-44487, BIT-node-min-2023-44487, BIT-solr-2023-44487, BIT-tomcat-2023-44487, BIT-varnish-2023-44487, CVE-2023-44487, GHSA-qppj-fm5r-hxr3 (CVSS 6.9)",
+          "sca": {
+            "aliases": [
+              "BIT-apisix-2023-44487",
+              "BIT-aspnet-core-2023-44487",
+              "BIT-contour-2023-44487",
+              "BIT-dotnet-2023-44487",
+              "BIT-dotnet-sdk-2023-44487",
+              "BIT-envoy-2023-44487",
+              "BIT-golang-2023-44487",
+              "BIT-jenkins-2023-44487",
+              "BIT-kong-2023-44487",
+              "BIT-nginx-2023-44487",
+              "BIT-nginx-gateway-2023-44487",
+              "BIT-node-2023-44487",
+              "BIT-node-min-2023-44487",
+              "BIT-solr-2023-44487",
+              "BIT-tomcat-2023-44487",
+              "BIT-varnish-2023-44487",
+              "CVE-2023-44487",
+              "GHSA-qppj-fm5r-hxr3"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GHSA-qppj-fm5r-hxr3"
+            ],
+            "package": "golang.org/x/net",
+            "version": "0.0.0-20191004110552-13f9640d40b9"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2025-3488",
+            "value": "GO-2025-3488"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/oauth2 0.0.0-20190604053449-0f29369cfe45 is affected by CVE-2025-22868, GHSA-6v2p-p543-phr9, GO-2025-3488 (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2025-22868",
+              "GHSA-6v2p-p543-phr9",
+              "GO-2025-3488"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2025-3488",
+              "GHSA-6v2p-p543-phr9"
+            ],
+            "package": "golang.org/x/oauth2",
+            "version": "0.0.0-20190604053449-0f29369cfe45"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2022-0493",
+            "value": "GO-2022-0493"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/sys 0.0.0-20190826190057-c7b8b68b1456 is affected by BIT-golang-2022-29526, CVE-2022-29526, GHSA-p782-xgp4-8hr8, GO-2022-0493 (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "BIT-golang-2022-29526",
+              "CVE-2022-29526",
+              "GHSA-p782-xgp4-8hr8",
+              "GO-2022-0493"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2022-0493",
+              "GHSA-p782-xgp4-8hr8"
+            ],
+            "package": "golang.org/x/sys",
+            "version": "0.0.0-20190826190057-c7b8b68b1456"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5024",
+            "value": "GO-2026-5024"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/sys 0.0.0-20190826190057-c7b8b68b1456 is affected by CVE-2026-39824, GO-2026-5024 \u2014 no CVSS score recorded, so this is UNGRADED and holds the loop open",
+          "sca": {
+            "aliases": [
+              "CVE-2026-39824",
+              "GO-2026-5024"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5024"
+            ],
+            "package": "golang.org/x/sys",
+            "version": "0.0.0-20190826190057-c7b8b68b1456"
+          },
+          "severity": "WARNING",
+          "severity_class": ""
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2020-0015",
+            "value": "GO-2020-0015"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/text 0.3.2 is affected by CVE-2020-14040, GHSA-5rcv-m4m3-hfh7, GO-2020-0015 (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2020-14040",
+              "GHSA-5rcv-m4m3-hfh7",
+              "GO-2020-0015"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2020-0015",
+              "GHSA-5rcv-m4m3-hfh7"
+            ],
+            "package": "golang.org/x/text",
+            "version": "0.3.2"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2021-0113",
+            "value": "GO-2021-0113"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/text 0.3.2 is affected by CVE-2021-38561, GHSA-ppp9-7jff-5vj2, GO-2021-0113 (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2021-38561",
+              "GHSA-ppp9-7jff-5vj2",
+              "GO-2021-0113"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2021-0113",
+              "GHSA-ppp9-7jff-5vj2"
+            ],
+            "package": "golang.org/x/text",
+            "version": "0.3.2"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2022-1059",
+            "value": "GO-2022-1059"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/text 0.3.2 is affected by CVE-2022-32149, GHSA-69ch-w2m2-3vjp, GO-2022-1059 (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2022-32149",
+              "GHSA-69ch-w2m2-3vjp",
+              "GO-2022-1059"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2022-1059",
+              "GHSA-69ch-w2m2-3vjp"
+            ],
+            "package": "golang.org/x/text",
+            "version": "0.3.2"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2026-5970",
+            "value": "GO-2026-5970"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go golang.org/x/text 0.3.2 is affected by CVE-2026-56852, GO-2026-5970 \u2014 no CVSS score recorded, so this is UNGRADED and holds the loop open",
+          "sca": {
+            "aliases": [
+              "CVE-2026-56852",
+              "GO-2026-5970"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2026-5970"
+            ],
+            "package": "golang.org/x/text",
+            "version": "0.3.2"
+          },
+          "severity": "WARNING",
+          "severity_class": ""
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2020-0036",
+            "value": "GO-2020-0036"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go gopkg.in/yaml.v2 2.2.4 is affected by CVE-2019-11254, GHSA-wxc4-f4m6-wwqv, GO-2020-0036 (CVSS 6.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2019-11254",
+              "GHSA-wxc4-f4m6-wwqv",
+              "GO-2020-0036"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2020-0036",
+              "GHSA-wxc4-f4m6-wwqv"
+            ],
+            "package": "gopkg.in/yaml.v2",
+            "version": "2.2.4"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2024-2748",
+            "value": "GO-2024-2748"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go k8s.io/apimachinery 0.17.0 is affected by CVE-2020-8559, GHSA-33c5-9fx5-fvjm, GO-2024-2748 (CVSS 6.8)",
+          "sca": {
+            "aliases": [
+              "CVE-2020-8559",
+              "GHSA-33c5-9fx5-fvjm",
+              "GO-2024-2748"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2024-2748",
+              "GHSA-33c5-9fx5-fvjm"
+            ],
+            "package": "k8s.io/apimachinery",
+            "version": "0.17.0"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GO-2021-0064",
+            "value": "GO-2021-0064"
+          },
+          "location": {
+            "path": "accelerators/gateway-kubernetes-discovery/go.sum",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Go k8s.io/client-go 0.17.0 is affected by CVE-2020-8565, GHSA-8cfg-vx93-jvxw, GO-2021-0064 (CVSS 4.7)",
+          "sca": {
+            "aliases": [
+              "CVE-2020-8565",
+              "GHSA-8cfg-vx93-jvxw",
+              "GO-2021-0064"
+            ],
+            "ecosystem": "Go",
+            "ids": [
+              "GO-2021-0064",
+              "GHSA-8cfg-vx93-jvxw"
+            ],
+            "package": "k8s.io/client-go",
+            "version": "0.17.0"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-4cx2-fc23-5wg6",
+            "value": "GHSA-4cx2-fc23-5wg6"
+          },
+          "location": {
+            "path": "core-services/audit-service/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.bouncycastle:bcpkix-jdk15to18 1.69 is affected by CVE-2025-8916, GHSA-4cx2-fc23-5wg6 (CVSS 6.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2025-8916",
+              "GHSA-4cx2-fc23-5wg6"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-4cx2-fc23-5wg6"
+            ],
+            "package": "org.bouncycastle:bcpkix-jdk15to18",
+            "version": "1.69"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-wg6q-6289-32hp",
+            "value": "GHSA-wg6q-6289-32hp"
+          },
+          "location": {
+            "path": "core-services/audit-service/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.bouncycastle:bcpkix-jdk15to18 1.69 is affected by CVE-2026-5588, GHSA-wg6q-6289-32hp (CVSS 6.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-5588",
+              "GHSA-wg6q-6289-32hp"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-wg6q-6289-32hp"
+            ],
+            "package": "org.bouncycastle:bcpkix-jdk15to18",
+            "version": "1.69"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j92g-9f8w-j867",
+            "value": "GHSA-j92g-9f8w-j867"
+          },
+          "location": {
+            "path": "core-services/audit-service/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.postgresql:postgresql 42.7.11 is affected by BIT-postgresql-jdbc-driver-2026-54291, CVE-2026-54291, GHSA-j92g-9f8w-j867 (CVSS 8.2)",
+          "sca": {
+            "aliases": [
+              "BIT-postgresql-jdbc-driver-2026-54291",
+              "CVE-2026-54291",
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "package": "org.postgresql:postgresql",
+            "version": "42.7.11"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j92g-9f8w-j867",
+            "value": "GHSA-j92g-9f8w-j867"
+          },
+          "location": {
+            "path": "core-services/boundary-service/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.postgresql:postgresql 42.7.11 is affected by BIT-postgresql-jdbc-driver-2026-54291, CVE-2026-54291, GHSA-j92g-9f8w-j867 (CVSS 8.2)",
+          "sca": {
+            "aliases": [
+              "BIT-postgresql-jdbc-driver-2026-54291",
+              "CVE-2026-54291",
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "package": "org.postgresql:postgresql",
+            "version": "42.7.11"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j92g-9f8w-j867",
+            "value": "GHSA-j92g-9f8w-j867"
+          },
+          "location": {
+            "path": "core-services/egov-accesscontrol/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.postgresql:postgresql 42.7.11 is affected by BIT-postgresql-jdbc-driver-2026-54291, CVE-2026-54291, GHSA-j92g-9f8w-j867 (CVSS 8.2)",
+          "sca": {
+            "aliases": [
+              "BIT-postgresql-jdbc-driver-2026-54291",
+              "CVE-2026-54291",
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "package": "org.postgresql:postgresql",
+            "version": "42.7.11"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-6xx3-rg99-gc3p",
+            "value": "GHSA-6xx3-rg99-gc3p"
+          },
+          "location": {
+            "path": "core-services/egov-enc-service/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.bouncycastle:bcprov-jdk15on 1.60 is affected by CVE-2020-15522, GHSA-6xx3-rg99-gc3p (CVSS 5.1)",
+          "sca": {
+            "aliases": [
+              "CVE-2020-15522",
+              "GHSA-6xx3-rg99-gc3p"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-6xx3-rg99-gc3p"
+            ],
+            "package": "org.bouncycastle:bcprov-jdk15on",
+            "version": "1.60"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-72m5-fvvv-55m6",
+            "value": "GHSA-72m5-fvvv-55m6"
+          },
+          "location": {
+            "path": "core-services/egov-enc-service/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.bouncycastle:bcprov-jdk15on 1.60 is affected by CVE-2020-26939, GHSA-72m5-fvvv-55m6 (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2020-26939",
+              "GHSA-72m5-fvvv-55m6"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-72m5-fvvv-55m6"
+            ],
+            "package": "org.bouncycastle:bcprov-jdk15on",
+            "version": "1.60"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-8xfc-gm6g-vgpv",
+            "value": "GHSA-8xfc-gm6g-vgpv"
+          },
+          "location": {
+            "path": "core-services/egov-enc-service/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.bouncycastle:bcprov-jdk15on 1.60 is affected by CVE-2024-29857, GHSA-8xfc-gm6g-vgpv (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2024-29857",
+              "GHSA-8xfc-gm6g-vgpv"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-8xfc-gm6g-vgpv"
+            ],
+            "package": "org.bouncycastle:bcprov-jdk15on",
+            "version": "1.60"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-hr8g-6v94-x4m9",
+            "value": "GHSA-hr8g-6v94-x4m9"
+          },
+          "location": {
+            "path": "core-services/egov-enc-service/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.bouncycastle:bcprov-jdk15on 1.60 is affected by CVE-2023-33201, GHSA-hr8g-6v94-x4m9 (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2023-33201",
+              "GHSA-hr8g-6v94-x4m9"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-hr8g-6v94-x4m9"
+            ],
+            "package": "org.bouncycastle:bcprov-jdk15on",
+            "version": "1.60"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-v435-xc8x-wvr9",
+            "value": "GHSA-v435-xc8x-wvr9"
+          },
+          "location": {
+            "path": "core-services/egov-enc-service/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.bouncycastle:bcprov-jdk15on 1.60 is affected by CVE-2024-30171, GHSA-v435-xc8x-wvr9 (CVSS 5.9)",
+          "sca": {
+            "aliases": [
+              "CVE-2024-30171",
+              "GHSA-v435-xc8x-wvr9"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-v435-xc8x-wvr9"
+            ],
+            "package": "org.bouncycastle:bcprov-jdk15on",
+            "version": "1.60"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-wjxj-5m7g-mg7q",
+            "value": "GHSA-wjxj-5m7g-mg7q"
+          },
+          "location": {
+            "path": "core-services/egov-enc-service/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.bouncycastle:bcprov-jdk15on 1.60 is affected by CVE-2023-33202, GHSA-wjxj-5m7g-mg7q (CVSS 5.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2023-33202",
+              "GHSA-wjxj-5m7g-mg7q"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-wjxj-5m7g-mg7q"
+            ],
+            "package": "org.bouncycastle:bcprov-jdk15on",
+            "version": "1.60"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j92g-9f8w-j867",
+            "value": "GHSA-j92g-9f8w-j867"
+          },
+          "location": {
+            "path": "core-services/egov-enc-service/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.postgresql:postgresql 42.7.11 is affected by BIT-postgresql-jdbc-driver-2026-54291, CVE-2026-54291, GHSA-j92g-9f8w-j867 (CVSS 8.2)",
+          "sca": {
+            "aliases": [
+              "BIT-postgresql-jdbc-driver-2026-54291",
+              "CVE-2026-54291",
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "package": "org.postgresql:postgresql",
+            "version": "42.7.11"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-gmg8-593g-7mv3",
+            "value": "GHSA-gmg8-593g-7mv3"
+          },
+          "location": {
+            "path": "core-services/egov-filestore/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.apache.poi:poi-ooxml 3.17 is affected by CVE-2025-31672, GHSA-gmg8-593g-7mv3 (CVSS 6.9)",
+          "sca": {
+            "aliases": [
+              "CVE-2025-31672",
+              "GHSA-gmg8-593g-7mv3"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-gmg8-593g-7mv3"
+            ],
+            "package": "org.apache.poi:poi-ooxml",
+            "version": "3.17"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j92g-9f8w-j867",
+            "value": "GHSA-j92g-9f8w-j867"
+          },
+          "location": {
+            "path": "core-services/egov-filestore/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.postgresql:postgresql 42.7.11 is affected by BIT-postgresql-jdbc-driver-2026-54291, CVE-2026-54291, GHSA-j92g-9f8w-j867 (CVSS 8.2)",
+          "sca": {
+            "aliases": [
+              "BIT-postgresql-jdbc-driver-2026-54291",
+              "CVE-2026-54291",
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "package": "org.postgresql:postgresql",
+            "version": "42.7.11"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j92g-9f8w-j867",
+            "value": "GHSA-j92g-9f8w-j867"
+          },
+          "location": {
+            "path": "core-services/egov-idgen/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.postgresql:postgresql 42.7.11 is affected by BIT-postgresql-jdbc-driver-2026-54291, CVE-2026-54291, GHSA-j92g-9f8w-j867 (CVSS 8.2)",
+          "sca": {
+            "aliases": [
+              "BIT-postgresql-jdbc-driver-2026-54291",
+              "CVE-2026-54291",
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "package": "org.postgresql:postgresql",
+            "version": "42.7.11"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-pmhh-3w7g-xqp8",
+            "value": "GHSA-pmhh-3w7g-xqp8"
+          },
+          "location": {
+            "path": "core-services/egov-localization/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.jsoup:jsoup 1.17.2 is affected by CVE-2026-71497, GHSA-pmhh-3w7g-xqp8 (CVSS 4.7)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-71497",
+              "GHSA-pmhh-3w7g-xqp8"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-pmhh-3w7g-xqp8"
+            ],
+            "package": "org.jsoup:jsoup",
+            "version": "1.17.2"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j92g-9f8w-j867",
+            "value": "GHSA-j92g-9f8w-j867"
+          },
+          "location": {
+            "path": "core-services/egov-localization/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.postgresql:postgresql 42.7.11 is affected by BIT-postgresql-jdbc-driver-2026-54291, CVE-2026-54291, GHSA-j92g-9f8w-j867 (CVSS 8.2)",
+          "sca": {
+            "aliases": [
+              "BIT-postgresql-jdbc-driver-2026-54291",
+              "CVE-2026-54291",
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "package": "org.postgresql:postgresql",
+            "version": "42.7.11"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-pmhh-3w7g-xqp8",
+            "value": "GHSA-pmhh-3w7g-xqp8"
+          },
+          "location": {
+            "path": "core-services/egov-location/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.jsoup:jsoup 1.15.3 is affected by CVE-2026-71497, GHSA-pmhh-3w7g-xqp8 (CVSS 4.7)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-71497",
+              "GHSA-pmhh-3w7g-xqp8"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-pmhh-3w7g-xqp8"
+            ],
+            "package": "org.jsoup:jsoup",
+            "version": "1.15.3"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j92g-9f8w-j867",
+            "value": "GHSA-j92g-9f8w-j867"
+          },
+          "location": {
+            "path": "core-services/egov-location/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.postgresql:postgresql 42.7.11 is affected by BIT-postgresql-jdbc-driver-2026-54291, CVE-2026-54291, GHSA-j92g-9f8w-j867 (CVSS 8.2)",
+          "sca": {
+            "aliases": [
+              "BIT-postgresql-jdbc-driver-2026-54291",
+              "CVE-2026-54291",
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "package": "org.postgresql:postgresql",
+            "version": "42.7.11"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j92g-9f8w-j867",
+            "value": "GHSA-j92g-9f8w-j867"
+          },
+          "location": {
+            "path": "core-services/egov-malware-detection/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.postgresql:postgresql 42.7.11 is affected by BIT-postgresql-jdbc-driver-2026-54291, CVE-2026-54291, GHSA-j92g-9f8w-j867 (CVSS 8.2)",
+          "sca": {
+            "aliases": [
+              "BIT-postgresql-jdbc-driver-2026-54291",
+              "CVE-2026-54291",
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "package": "org.postgresql:postgresql",
+            "version": "42.7.11"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-7r82-7xv7-xcpj",
+            "value": "GHSA-7r82-7xv7-xcpj"
+          },
+          "location": {
+            "path": "core-services/egov-notification-sms/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.apache.httpcomponents:httpclient 4.5.3 is affected by CVE-2020-13956, GHSA-7r82-7xv7-xcpj (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2020-13956",
+              "GHSA-7r82-7xv7-xcpj"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-7r82-7xv7-xcpj"
+            ],
+            "package": "org.apache.httpcomponents:httpclient",
+            "version": "4.5.3"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j288-q9x7-2f5v",
+            "value": "GHSA-j288-q9x7-2f5v"
+          },
+          "location": {
+            "path": "core-services/egov-otp/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven commons-lang:commons-lang 2.6 is affected by CVE-2025-48924, GHSA-j288-q9x7-2f5v (CVSS 6.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2025-48924",
+              "GHSA-j288-q9x7-2f5v"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j288-q9x7-2f5v"
+            ],
+            "package": "commons-lang:commons-lang",
+            "version": "2.6"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j92g-9f8w-j867",
+            "value": "GHSA-j92g-9f8w-j867"
+          },
+          "location": {
+            "path": "core-services/egov-otp/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.postgresql:postgresql 42.7.11 is affected by BIT-postgresql-jdbc-driver-2026-54291, CVE-2026-54291, GHSA-j92g-9f8w-j867 (CVSS 8.2)",
+          "sca": {
+            "aliases": [
+              "BIT-postgresql-jdbc-driver-2026-54291",
+              "CVE-2026-54291",
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "package": "org.postgresql:postgresql",
+            "version": "42.7.11"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j92g-9f8w-j867",
+            "value": "GHSA-j92g-9f8w-j867"
+          },
+          "location": {
+            "path": "core-services/egov-persister/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.postgresql:postgresql 42.7.11 is affected by BIT-postgresql-jdbc-driver-2026-54291, CVE-2026-54291, GHSA-j92g-9f8w-j867 (CVSS 8.2)",
+          "sca": {
+            "aliases": [
+              "BIT-postgresql-jdbc-driver-2026-54291",
+              "CVE-2026-54291",
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "package": "org.postgresql:postgresql",
+            "version": "42.7.11"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j92g-9f8w-j867",
+            "value": "GHSA-j92g-9f8w-j867"
+          },
+          "location": {
+            "path": "core-services/egov-pg-service/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.postgresql:postgresql 42.7.11 is affected by BIT-postgresql-jdbc-driver-2026-54291, CVE-2026-54291, GHSA-j92g-9f8w-j867 (CVSS 8.2)",
+          "sca": {
+            "aliases": [
+              "BIT-postgresql-jdbc-driver-2026-54291",
+              "CVE-2026-54291",
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "package": "org.postgresql:postgresql",
+            "version": "42.7.11"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j92g-9f8w-j867",
+            "value": "GHSA-j92g-9f8w-j867"
+          },
+          "location": {
+            "path": "core-services/egov-url-shortening/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.postgresql:postgresql 42.7.11 is affected by BIT-postgresql-jdbc-driver-2026-54291, CVE-2026-54291, GHSA-j92g-9f8w-j867 (CVSS 8.2)",
+          "sca": {
+            "aliases": [
+              "BIT-postgresql-jdbc-driver-2026-54291",
+              "CVE-2026-54291",
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "package": "org.postgresql:postgresql",
+            "version": "42.7.11"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-pfh2-hfmq-phg5",
+            "value": "GHSA-pfh2-hfmq-phg5"
+          },
+          "location": {
+            "path": "core-services/egov-user/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven com.jayway.jsonpath:json-path 2.2.0 is affected by CVE-2023-51074, GHSA-pfh2-hfmq-phg5 (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2023-51074",
+              "GHSA-pfh2-hfmq-phg5"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-pfh2-hfmq-phg5"
+            ],
+            "package": "com.jayway.jsonpath:json-path",
+            "version": "2.2.0"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-wf66-mphr-4c4r",
+            "value": "GHSA-wf66-mphr-4c4r"
+          },
+          "location": {
+            "path": "core-services/egov-user/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.apache.kafka:kafka-clients 1.1.1 is affected by BIT-kafka-2026-33558, CVE-2026-33558, GHSA-wf66-mphr-4c4r (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "BIT-kafka-2026-33558",
+              "CVE-2026-33558",
+              "GHSA-wf66-mphr-4c4r"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-wf66-mphr-4c4r"
+            ],
+            "package": "org.apache.kafka:kafka-clients",
+            "version": "1.1.1"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-pmhh-3w7g-xqp8",
+            "value": "GHSA-pmhh-3w7g-xqp8"
+          },
+          "location": {
+            "path": "core-services/egov-user/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.jsoup:jsoup 1.15.3 is affected by CVE-2026-71497, GHSA-pmhh-3w7g-xqp8 (CVSS 4.7)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-71497",
+              "GHSA-pmhh-3w7g-xqp8"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-pmhh-3w7g-xqp8"
+            ],
+            "package": "org.jsoup:jsoup",
+            "version": "1.15.3"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j92g-9f8w-j867",
+            "value": "GHSA-j92g-9f8w-j867"
+          },
+          "location": {
+            "path": "core-services/egov-user/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.postgresql:postgresql 42.7.11 is affected by BIT-postgresql-jdbc-driver-2026-54291, CVE-2026-54291, GHSA-j92g-9f8w-j867 (CVSS 8.2)",
+          "sca": {
+            "aliases": [
+              "BIT-postgresql-jdbc-driver-2026-54291",
+              "CVE-2026-54291",
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "package": "org.postgresql:postgresql",
+            "version": "42.7.11"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-53w6-v7cv-fc9h",
+            "value": "GHSA-53w6-v7cv-fc9h"
+          },
+          "location": {
+            "path": "core-services/egov-user/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.springframework.kafka:spring-kafka 1.3.11.RELEASE is affected by CVE-2026-41727, GHSA-53w6-v7cv-fc9h (CVSS 6.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-41727",
+              "GHSA-53w6-v7cv-fc9h"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-53w6-v7cv-fc9h"
+            ],
+            "package": "org.springframework.kafka:spring-kafka",
+            "version": "1.3.11.RELEASE"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-xq69-5h5v-x9x4",
+            "value": "GHSA-xq69-5h5v-x9x4"
+          },
+          "location": {
+            "path": "core-services/egov-user/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.springframework.kafka:spring-kafka 1.3.11.RELEASE is affected by CVE-2026-41731, GHSA-xq69-5h5v-x9x4 (CVSS 8.1)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-41731",
+              "GHSA-xq69-5h5v-x9x4"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-xq69-5h5v-x9x4"
+            ],
+            "package": "org.springframework.kafka:spring-kafka",
+            "version": "1.3.11.RELEASE"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-xvfq-4q6q-gxx7",
+            "value": "GHSA-xvfq-4q6q-gxx7"
+          },
+          "location": {
+            "path": "core-services/egov-user/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.springframework.kafka:spring-kafka 1.3.11.RELEASE is affected by CVE-2026-41726, GHSA-xvfq-4q6q-gxx7 (CVSS 6.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-41726",
+              "GHSA-xvfq-4q6q-gxx7"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-xvfq-4q6q-gxx7"
+            ],
+            "package": "org.springframework.kafka:spring-kafka",
+            "version": "1.3.11.RELEASE"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-h4x4-5qp2-wp46",
+            "value": "GHSA-h4x4-5qp2-wp46"
+          },
+          "location": {
+            "path": "core-services/egov-workflow-v2/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven com.fasterxml.jackson.datatype:jackson-datatype-jsr310 2.7.4 is affected by CVE-2018-1000873, GHSA-h4x4-5qp2-wp46 (CVSS 6.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2018-1000873",
+              "GHSA-h4x4-5qp2-wp46"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-h4x4-5qp2-wp46"
+            ],
+            "package": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310",
+            "version": "2.7.4"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j92g-9f8w-j867",
+            "value": "GHSA-j92g-9f8w-j867"
+          },
+          "location": {
+            "path": "core-services/egov-workflow-v2/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.postgresql:postgresql 42.7.11 is affected by BIT-postgresql-jdbc-driver-2026-54291, CVE-2026-54291, GHSA-j92g-9f8w-j867 (CVSS 8.2)",
+          "sca": {
+            "aliases": [
+              "BIT-postgresql-jdbc-driver-2026-54291",
+              "CVE-2026-54291",
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "package": "org.postgresql:postgresql",
+            "version": "42.7.11"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j288-q9x7-2f5v",
+            "value": "GHSA-j288-q9x7-2f5v"
+          },
+          "location": {
+            "path": "core-services/libraries/mdms-client/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven commons-lang:commons-lang 2.6 is affected by CVE-2025-48924, GHSA-j288-q9x7-2f5v (CVSS 6.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2025-48924",
+              "GHSA-j288-q9x7-2f5v"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j288-q9x7-2f5v"
+            ],
+            "package": "commons-lang:commons-lang",
+            "version": "2.6"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-jhq6-gfmj-v8fx",
+            "value": "GHSA-jhq6-gfmj-v8fx"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven ch.qos.logback:logback-core 1.5.25 is affected by CVE-2026-10532, GHSA-jhq6-gfmj-v8fx (CVSS 2.9)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-10532",
+              "GHSA-jhq6-gfmj-v8fx"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-jhq6-gfmj-v8fx"
+            ],
+            "package": "ch.qos.logback:logback-core",
+            "version": "1.5.25"
+          },
+          "severity": "INFO",
+          "severity_class": "low"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-p47f-322f-whfh",
+            "value": "GHSA-p47f-322f-whfh"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven ch.qos.logback:logback-core 1.5.25 is affected by CVE-2026-9828, GHSA-p47f-322f-whfh (CVSS 1.2)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-9828",
+              "GHSA-p47f-322f-whfh"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-p47f-322f-whfh"
+            ],
+            "package": "ch.qos.logback:logback-core",
+            "version": "1.5.25"
+          },
+          "severity": "INFO",
+          "severity_class": "low"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-r7wm-3cxj-wff9",
+            "value": "GHSA-r7wm-3cxj-wff9"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven com.fasterxml.jackson.core:jackson-core 2.18.6 is affected by GHSA-r7wm-3cxj-wff9 (CVSS 8.7)",
+          "sca": {
+            "aliases": [
+              "GHSA-r7wm-3cxj-wff9"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-r7wm-3cxj-wff9"
+            ],
+            "package": "com.fasterxml.jackson.core:jackson-core",
+            "version": "2.18.6"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-3pjw-73gf-8qr5",
+            "value": "GHSA-3pjw-73gf-8qr5"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven com.fasterxml.jackson.core:jackson-databind 2.18.6 is affected by CVE-2026-59888, GHSA-3pjw-73gf-8qr5 (CVSS 6.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-59888",
+              "GHSA-3pjw-73gf-8qr5"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-3pjw-73gf-8qr5"
+            ],
+            "package": "com.fasterxml.jackson.core:jackson-databind",
+            "version": "2.18.6"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-5gvw-p9qm-jgwh",
+            "value": "GHSA-5gvw-p9qm-jgwh"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven com.fasterxml.jackson.core:jackson-databind 2.18.6 is affected by CVE-2026-59889, GHSA-5gvw-p9qm-jgwh (CVSS 6.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-59889",
+              "GHSA-5gvw-p9qm-jgwh"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-5gvw-p9qm-jgwh"
+            ],
+            "package": "com.fasterxml.jackson.core:jackson-databind",
+            "version": "2.18.6"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-5jmj-h7xm-6q6v",
+            "value": "GHSA-5jmj-h7xm-6q6v"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven com.fasterxml.jackson.core:jackson-databind 2.18.6 is affected by CVE-2026-54515, GHSA-5jmj-h7xm-6q6v (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-54515",
+              "GHSA-5jmj-h7xm-6q6v"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-5jmj-h7xm-6q6v"
+            ],
+            "package": "com.fasterxml.jackson.core:jackson-databind",
+            "version": "2.18.6"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-hgj6-7826-r7m5",
+            "value": "GHSA-hgj6-7826-r7m5"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven com.fasterxml.jackson.core:jackson-databind 2.18.6 is affected by CVE-2026-54514, GHSA-hgj6-7826-r7m5 (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-54514",
+              "GHSA-hgj6-7826-r7m5"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-hgj6-7826-r7m5"
+            ],
+            "package": "com.fasterxml.jackson.core:jackson-databind",
+            "version": "2.18.6"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j3rv-43j4-c7qm",
+            "value": "GHSA-j3rv-43j4-c7qm"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven com.fasterxml.jackson.core:jackson-databind 2.18.6 is affected by CVE-2026-54512, GHSA-j3rv-43j4-c7qm (CVSS 8.1)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-54512",
+              "GHSA-j3rv-43j4-c7qm"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j3rv-43j4-c7qm"
+            ],
+            "package": "com.fasterxml.jackson.core:jackson-databind",
+            "version": "2.18.6"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-mhm7-754m-9p8w",
+            "value": "GHSA-mhm7-754m-9p8w"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven com.fasterxml.jackson.core:jackson-databind 2.18.6 is affected by GHSA-mhm7-754m-9p8w (CVSS 6.5)",
+          "sca": {
+            "aliases": [
+              "GHSA-mhm7-754m-9p8w"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-mhm7-754m-9p8w"
+            ],
+            "package": "com.fasterxml.jackson.core:jackson-databind",
+            "version": "2.18.6"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-rmj7-2vxq-3g9f",
+            "value": "GHSA-rmj7-2vxq-3g9f"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven com.fasterxml.jackson.core:jackson-databind 2.18.6 is affected by CVE-2026-54513, GHSA-rmj7-2vxq-3g9f (CVSS 8.1)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-54513",
+              "GHSA-rmj7-2vxq-3g9f"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-rmj7-2vxq-3g9f"
+            ],
+            "package": "com.fasterxml.jackson.core:jackson-databind",
+            "version": "2.18.6"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-qv9r-c865-cp47",
+            "value": "GHSA-qv9r-c865-cp47"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.apache.logging.log4j:log4j-api 2.24.3 is affected by CVE-2026-49844, GHSA-qv9r-c865-cp47 (CVSS 6.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-49844",
+              "GHSA-qv9r-c865-cp47"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-qv9r-c865-cp47"
+            ],
+            "package": "org.apache.logging.log4j:log4j-api",
+            "version": "2.24.3"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-563x-q5rq-57qp",
+            "value": "GHSA-563x-q5rq-57qp"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.apache.tomcat.embed:tomcat-embed-core 10.1.45 is affected by BIT-tomcat-2026-24880, CVE-2026-24880, GHSA-563x-q5rq-57qp (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "BIT-tomcat-2026-24880",
+              "CVE-2026-24880",
+              "GHSA-563x-q5rq-57qp"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-563x-q5rq-57qp"
+            ],
+            "package": "org.apache.tomcat.embed:tomcat-embed-core",
+            "version": "10.1.45"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-5m62-pw8w-7w9f",
+            "value": "GHSA-5m62-pw8w-7w9f"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.apache.tomcat.embed:tomcat-embed-core 10.1.45 is affected by BIT-tomcat-2026-43515, CVE-2026-43515, GHSA-5m62-pw8w-7w9f (CVSS 9.1)",
+          "sca": {
+            "aliases": [
+              "BIT-tomcat-2026-43515",
+              "CVE-2026-43515",
+              "GHSA-5m62-pw8w-7w9f"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-5m62-pw8w-7w9f"
+            ],
+            "package": "org.apache.tomcat.embed:tomcat-embed-core",
+            "version": "10.1.45"
+          },
+          "severity": "ERROR",
+          "severity_class": "critical"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-5mp6-jrq3-r938",
+            "value": "GHSA-5mp6-jrq3-r938"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.apache.tomcat.embed:tomcat-embed-core 10.1.45 is affected by BIT-tomcat-2026-43513, CVE-2026-43513, GHSA-5mp6-jrq3-r938 (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "BIT-tomcat-2026-43513",
+              "CVE-2026-43513",
+              "GHSA-5mp6-jrq3-r938"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-5mp6-jrq3-r938"
+            ],
+            "package": "org.apache.tomcat.embed:tomcat-embed-core",
+            "version": "10.1.45"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-9m3c-qcxr-9x87",
+            "value": "GHSA-9m3c-qcxr-9x87"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.apache.tomcat.embed:tomcat-embed-core 10.1.45 is affected by BIT-tomcat-2026-25854, CVE-2026-25854, GHSA-9m3c-qcxr-9x87 (CVSS 6.9)",
+          "sca": {
+            "aliases": [
+              "BIT-tomcat-2026-25854",
+              "CVE-2026-25854",
+              "GHSA-9m3c-qcxr-9x87"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-9m3c-qcxr-9x87"
+            ],
+            "package": "org.apache.tomcat.embed:tomcat-embed-core",
+            "version": "10.1.45"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-9m89-8frq-c98c",
+            "value": "GHSA-9m89-8frq-c98c"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.apache.tomcat.embed:tomcat-embed-core 10.1.45 is affected by BIT-tomcat-2026-43514, CVE-2026-43514, GHSA-9m89-8frq-c98c (CVSS 3.7)",
+          "sca": {
+            "aliases": [
+              "BIT-tomcat-2026-43514",
+              "CVE-2026-43514",
+              "GHSA-9m89-8frq-c98c"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-9m89-8frq-c98c"
+            ],
+            "package": "org.apache.tomcat.embed:tomcat-embed-core",
+            "version": "10.1.45"
+          },
+          "severity": "INFO",
+          "severity_class": "low"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-fpj8-gq4v-p354",
+            "value": "GHSA-fpj8-gq4v-p354"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.apache.tomcat.embed:tomcat-embed-core 10.1.45 is affected by BIT-tomcat-2025-66614, CVE-2025-66614, GHSA-fpj8-gq4v-p354 (CVSS 9.1)",
+          "sca": {
+            "aliases": [
+              "BIT-tomcat-2025-66614",
+              "CVE-2025-66614",
+              "GHSA-fpj8-gq4v-p354"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-fpj8-gq4v-p354"
+            ],
+            "package": "org.apache.tomcat.embed:tomcat-embed-core",
+            "version": "10.1.45"
+          },
+          "severity": "ERROR",
+          "severity_class": "critical"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-fv25-8xcx-gqjc",
+            "value": "GHSA-fv25-8xcx-gqjc"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.apache.tomcat.embed:tomcat-embed-core 10.1.45 is affected by BIT-tomcat-2026-42498, CVE-2026-42498, GHSA-fv25-8xcx-gqjc (CVSS 7.3)",
+          "sca": {
+            "aliases": [
+              "BIT-tomcat-2026-42498",
+              "CVE-2026-42498",
+              "GHSA-fv25-8xcx-gqjc"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-fv25-8xcx-gqjc"
+            ],
+            "package": "org.apache.tomcat.embed:tomcat-embed-core",
+            "version": "10.1.45"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-gx5v-xp9w-j4cg",
+            "value": "GHSA-gx5v-xp9w-j4cg"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.apache.tomcat.embed:tomcat-embed-core 10.1.45 is affected by BIT-tomcat-2026-41284, CVE-2026-41284, GHSA-gx5v-xp9w-j4cg (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "BIT-tomcat-2026-41284",
+              "CVE-2026-41284",
+              "GHSA-gx5v-xp9w-j4cg"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-gx5v-xp9w-j4cg"
+            ],
+            "package": "org.apache.tomcat.embed:tomcat-embed-core",
+            "version": "10.1.45"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-h6fc-48rj-7qqh",
+            "value": "GHSA-h6fc-48rj-7qqh"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.apache.tomcat.embed:tomcat-embed-core 10.1.45 is affected by BIT-tomcat-2026-43512, CVE-2026-43512, GHSA-h6fc-48rj-7qqh (CVSS 9.8)",
+          "sca": {
+            "aliases": [
+              "BIT-tomcat-2026-43512",
+              "CVE-2026-43512",
+              "GHSA-h6fc-48rj-7qqh"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-h6fc-48rj-7qqh"
+            ],
+            "package": "org.apache.tomcat.embed:tomcat-embed-core",
+            "version": "10.1.45"
+          },
+          "severity": "ERROR",
+          "severity_class": "critical"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-hgrr-935x-pq79",
+            "value": "GHSA-hgrr-935x-pq79"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.apache.tomcat.embed:tomcat-embed-core 10.1.45 is affected by BIT-tomcat-2025-61795, CVE-2025-61795, GHSA-hgrr-935x-pq79 (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "BIT-tomcat-2025-61795",
+              "CVE-2025-61795",
+              "GHSA-hgrr-935x-pq79"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-hgrr-935x-pq79"
+            ],
+            "package": "org.apache.tomcat.embed:tomcat-embed-core",
+            "version": "10.1.45"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-mgp5-rv84-w37q",
+            "value": "GHSA-mgp5-rv84-w37q"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.apache.tomcat.embed:tomcat-embed-core 10.1.45 is affected by BIT-tomcat-2026-24734, CVE-2026-24734, GHSA-mgp5-rv84-w37q (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "BIT-tomcat-2026-24734",
+              "CVE-2026-24734",
+              "GHSA-mgp5-rv84-w37q"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-mgp5-rv84-w37q"
+            ],
+            "package": "org.apache.tomcat.embed:tomcat-embed-core",
+            "version": "10.1.45"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-r29c-68gh-xp6x",
+            "value": "GHSA-r29c-68gh-xp6x"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.apache.tomcat.embed:tomcat-embed-core 10.1.45 is affected by BIT-tomcat-2026-41293, CVE-2026-41293, GHSA-r29c-68gh-xp6x (CVSS 9.8)",
+          "sca": {
+            "aliases": [
+              "BIT-tomcat-2026-41293",
+              "CVE-2026-41293",
+              "GHSA-r29c-68gh-xp6x"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-r29c-68gh-xp6x"
+            ],
+            "package": "org.apache.tomcat.embed:tomcat-embed-core",
+            "version": "10.1.45"
+          },
+          "severity": "ERROR",
+          "severity_class": "critical"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-rv64-5gf8-9qq8",
+            "value": "GHSA-rv64-5gf8-9qq8"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.apache.tomcat.embed:tomcat-embed-core 10.1.45 is affected by BIT-tomcat-2026-34483, CVE-2026-34483, GHSA-rv64-5gf8-9qq8 (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "BIT-tomcat-2026-34483",
+              "CVE-2026-34483",
+              "GHSA-rv64-5gf8-9qq8"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-rv64-5gf8-9qq8"
+            ],
+            "package": "org.apache.tomcat.embed:tomcat-embed-core",
+            "version": "10.1.45"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-x4m4-345f-5h5g",
+            "value": "GHSA-x4m4-345f-5h5g"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.apache.tomcat.embed:tomcat-embed-core 10.1.45 is affected by BIT-tomcat-2026-34487, CVE-2026-34487, GHSA-x4m4-345f-5h5g (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "BIT-tomcat-2026-34487",
+              "CVE-2026-34487",
+              "GHSA-x4m4-345f-5h5g"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-x4m4-345f-5h5g"
+            ],
+            "package": "org.apache.tomcat.embed:tomcat-embed-core",
+            "version": "10.1.45"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-wwpq-f5c3-7hvx",
+            "value": "GHSA-wwpq-f5c3-7hvx"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.springframework.boot:spring-boot 3.4.5 is affected by CVE-2026-40973, GHSA-wwpq-f5c3-7hvx (CVSS 7.0)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-40973",
+              "GHSA-wwpq-f5c3-7hvx"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-wwpq-f5c3-7hvx"
+            ],
+            "package": "org.springframework.boot:spring-boot",
+            "version": "3.4.5"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-ggg2-9786-hwc8",
+            "value": "GHSA-ggg2-9786-hwc8"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.springframework.boot:spring-boot-autoconfigure 3.4.5 is affected by CVE-2026-41001, GHSA-ggg2-9786-hwc8 (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-41001",
+              "GHSA-ggg2-9786-hwc8"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-ggg2-9786-hwc8"
+            ],
+            "package": "org.springframework.boot:spring-boot-autoconfigure",
+            "version": "3.4.5"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-659m-px2c-25wj",
+            "value": "GHSA-659m-px2c-25wj"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.springframework:spring-core 6.2.11 is affected by CVE-2026-41848, GHSA-659m-px2c-25wj (CVSS 3.7)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-41848",
+              "GHSA-659m-px2c-25wj"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-659m-px2c-25wj"
+            ],
+            "package": "org.springframework:spring-core",
+            "version": "6.2.11"
+          },
+          "severity": "INFO",
+          "severity_class": "low"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-9f52-rjqv-25qv",
+            "value": "GHSA-9f52-rjqv-25qv"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.springframework:spring-expression 6.2.11 is affected by CVE-2026-41852, GHSA-9f52-rjqv-25qv (CVSS 3.7)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-41852",
+              "GHSA-9f52-rjqv-25qv"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-9f52-rjqv-25qv"
+            ],
+            "package": "org.springframework:spring-expression",
+            "version": "6.2.11"
+          },
+          "severity": "INFO",
+          "severity_class": "low"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-r5w3-xv2f-j59q",
+            "value": "GHSA-r5w3-xv2f-j59q"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.springframework:spring-expression 6.2.11 is affected by CVE-2026-41850, GHSA-r5w3-xv2f-j59q (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-41850",
+              "GHSA-r5w3-xv2f-j59q"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-r5w3-xv2f-j59q"
+            ],
+            "package": "org.springframework:spring-expression",
+            "version": "6.2.11"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-wxpp-56q6-5pcg",
+            "value": "GHSA-wxpp-56q6-5pcg"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.springframework:spring-expression 6.2.11 is affected by CVE-2026-41851, GHSA-wxpp-56q6-5pcg (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-41851",
+              "GHSA-wxpp-56q6-5pcg"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-wxpp-56q6-5pcg"
+            ],
+            "package": "org.springframework:spring-expression",
+            "version": "6.2.11"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-7m2p-62gw-p8qq",
+            "value": "GHSA-7m2p-62gw-p8qq"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.springframework:spring-web 6.2.11 is affected by CVE-2026-41854, GHSA-7m2p-62gw-p8qq (CVSS 4.2)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-41854",
+              "GHSA-7m2p-62gw-p8qq"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-7m2p-62gw-p8qq"
+            ],
+            "package": "org.springframework:spring-web",
+            "version": "6.2.11"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-3chg-m5w7-qfv5",
+            "value": "GHSA-3chg-m5w7-qfv5"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.springframework:spring-webmvc 6.2.11 is affected by CVE-2026-41845, GHSA-3chg-m5w7-qfv5 (CVSS 7.1)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-41845",
+              "GHSA-3chg-m5w7-qfv5"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-3chg-m5w7-qfv5"
+            ],
+            "package": "org.springframework:spring-webmvc",
+            "version": "6.2.11"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-4773-3jfm-qmx3",
+            "value": "GHSA-4773-3jfm-qmx3"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.springframework:spring-webmvc 6.2.11 is affected by CVE-2026-22737, GHSA-4773-3jfm-qmx3 (CVSS 5.9)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-22737",
+              "GHSA-4773-3jfm-qmx3"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-4773-3jfm-qmx3"
+            ],
+            "package": "org.springframework:spring-webmvc",
+            "version": "6.2.11"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-6hcq-hmm3-jj3c",
+            "value": "GHSA-6hcq-hmm3-jj3c"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.springframework:spring-webmvc 6.2.11 is affected by CVE-2026-22735, GHSA-6hcq-hmm3-jj3c (CVSS 2.6)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-22735",
+              "GHSA-6hcq-hmm3-jj3c"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-6hcq-hmm3-jj3c"
+            ],
+            "package": "org.springframework:spring-webmvc",
+            "version": "6.2.11"
+          },
+          "severity": "INFO",
+          "severity_class": "low"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-6p4f-wcwh-5vvm",
+            "value": "GHSA-6p4f-wcwh-5vvm"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.springframework:spring-webmvc 6.2.11 is affected by CVE-2026-22745, GHSA-6p4f-wcwh-5vvm (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-22745",
+              "GHSA-6p4f-wcwh-5vvm"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-6p4f-wcwh-5vvm"
+            ],
+            "package": "org.springframework:spring-webmvc",
+            "version": "6.2.11"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-72pg-x5f8-j25j",
+            "value": "GHSA-72pg-x5f8-j25j"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.springframework:spring-webmvc 6.2.11 is affected by CVE-2026-41843, GHSA-72pg-x5f8-j25j (CVSS 5.9)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-41843",
+              "GHSA-72pg-x5f8-j25j"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-72pg-x5f8-j25j"
+            ],
+            "package": "org.springframework:spring-webmvc",
+            "version": "6.2.11"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-957g-f97v-vppc",
+            "value": "GHSA-957g-f97v-vppc"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.springframework:spring-webmvc 6.2.11 is affected by CVE-2026-41846, GHSA-957g-f97v-vppc (CVSS 5.9)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-41846",
+              "GHSA-957g-f97v-vppc"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-957g-f97v-vppc"
+            ],
+            "package": "org.springframework:spring-webmvc",
+            "version": "6.2.11"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-cjpg-rgq5-fr37",
+            "value": "GHSA-cjpg-rgq5-fr37"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.springframework:spring-webmvc 6.2.11 is affected by CVE-2026-41853, GHSA-cjpg-rgq5-fr37 (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-41853",
+              "GHSA-cjpg-rgq5-fr37"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-cjpg-rgq5-fr37"
+            ],
+            "package": "org.springframework:spring-webmvc",
+            "version": "6.2.11"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-h3qp-gqrc-q736",
+            "value": "GHSA-h3qp-gqrc-q736"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.springframework:spring-webmvc 6.2.11 is affected by CVE-2026-41844, GHSA-h3qp-gqrc-q736 (CVSS 4.2)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-41844",
+              "GHSA-h3qp-gqrc-q736"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-h3qp-gqrc-q736"
+            ],
+            "package": "org.springframework:spring-webmvc",
+            "version": "6.2.11"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-mq64-j8f9-9gcj",
+            "value": "GHSA-mq64-j8f9-9gcj"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.springframework:spring-webmvc 6.2.11 is affected by CVE-2026-41841, GHSA-mq64-j8f9-9gcj (CVSS 5.9)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-41841",
+              "GHSA-mq64-j8f9-9gcj"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-mq64-j8f9-9gcj"
+            ],
+            "package": "org.springframework:spring-webmvc",
+            "version": "6.2.11"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-wg35-8jpf-2xv3",
+            "value": "GHSA-wg35-8jpf-2xv3"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.springframework:spring-webmvc 6.2.11 is affected by CVE-2026-22741, GHSA-wg35-8jpf-2xv3 (CVSS 3.1)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-22741",
+              "GHSA-wg35-8jpf-2xv3"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-wg35-8jpf-2xv3"
+            ],
+            "package": "org.springframework:spring-webmvc",
+            "version": "6.2.11"
+          },
+          "severity": "INFO",
+          "severity_class": "low"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-x23c-287f-qqv5",
+            "value": "GHSA-x23c-287f-qqv5"
+          },
+          "location": {
+            "path": "core-services/libraries/services-common/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.springframework:spring-webmvc 6.2.11 is affected by CVE-2026-41842, GHSA-x23c-287f-qqv5 (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-41842",
+              "GHSA-x23c-287f-qqv5"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-x23c-287f-qqv5"
+            ],
+            "package": "org.springframework:spring-webmvc",
+            "version": "6.2.11"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-pmhh-3w7g-xqp8",
+            "value": "GHSA-pmhh-3w7g-xqp8"
+          },
+          "location": {
+            "path": "core-services/libraries/tracer/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.jsoup:jsoup 1.17.2 is affected by CVE-2026-71497, GHSA-pmhh-3w7g-xqp8 (CVSS 4.7)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-71497",
+              "GHSA-pmhh-3w7g-xqp8"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-pmhh-3w7g-xqp8"
+            ],
+            "package": "org.jsoup:jsoup",
+            "version": "1.17.2"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j92g-9f8w-j867",
+            "value": "GHSA-j92g-9f8w-j867"
+          },
+          "location": {
+            "path": "core-services/mdms-v2/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.postgresql:postgresql 42.7.11 is affected by BIT-postgresql-jdbc-driver-2026-54291, CVE-2026-54291, GHSA-j92g-9f8w-j867 (CVSS 8.2)",
+          "sca": {
+            "aliases": [
+              "BIT-postgresql-jdbc-driver-2026-54291",
+              "CVE-2026-54291",
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "package": "org.postgresql:postgresql",
+            "version": "42.7.11"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-4x5r-pxfx-6jf8",
+            "value": "GHSA-4x5r-pxfx-6jf8"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm @babel/core 7.29.0 is affected by CVE-2026-49356, GHSA-4x5r-pxfx-6jf8 (CVSS 3.2)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-49356",
+              "GHSA-4x5r-pxfx-6jf8"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-4x5r-pxfx-6jf8"
+            ],
+            "package": "@babel/core",
+            "version": "7.29.0"
+          },
+          "severity": "INFO",
+          "severity_class": "low"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-42h9-826w-cgv3",
+            "value": "GHSA-42h9-826w-cgv3"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm axios 1.16.0 is affected by CVE-2026-67313, GHSA-42h9-826w-cgv3 (CVSS 6.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-67313",
+              "GHSA-42h9-826w-cgv3"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-42h9-826w-cgv3"
+            ],
+            "package": "axios",
+            "version": "1.16.0"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-7q8q-rj6j-mhjq",
+            "value": "GHSA-7q8q-rj6j-mhjq"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm axios 1.16.0 is affected by CVE-2026-67319, GHSA-7q8q-rj6j-mhjq (CVSS 6.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-67319",
+              "GHSA-7q8q-rj6j-mhjq"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-7q8q-rj6j-mhjq"
+            ],
+            "package": "axios",
+            "version": "1.16.0"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-f4gw-2p7v-4548",
+            "value": "GHSA-f4gw-2p7v-4548"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm axios 1.16.0 is affected by CVE-2026-67315, GHSA-f4gw-2p7v-4548 (CVSS 6.9)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-67315",
+              "GHSA-f4gw-2p7v-4548"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-f4gw-2p7v-4548"
+            ],
+            "package": "axios",
+            "version": "1.16.0"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-gcfj-64vw-6mp9",
+            "value": "GHSA-gcfj-64vw-6mp9"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm axios 1.16.0 is affected by CVE-2026-67320, GHSA-gcfj-64vw-6mp9 (CVSS 8.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-67320",
+              "GHSA-gcfj-64vw-6mp9"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-gcfj-64vw-6mp9"
+            ],
+            "package": "axios",
+            "version": "1.16.0"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-hcpx-6fm6-wx23",
+            "value": "GHSA-hcpx-6fm6-wx23"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm axios 1.16.0 is affected by CVE-2026-67321, GHSA-hcpx-6fm6-wx23 (CVSS 6.9)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-67321",
+              "GHSA-hcpx-6fm6-wx23"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-hcpx-6fm6-wx23"
+            ],
+            "package": "axios",
+            "version": "1.16.0"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-jqh4-m9w3-8hp9",
+            "value": "GHSA-jqh4-m9w3-8hp9"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm axios 1.16.0 is affected by CVE-2026-67317, GHSA-jqh4-m9w3-8hp9 (CVSS 6.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-67317",
+              "GHSA-jqh4-m9w3-8hp9"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-jqh4-m9w3-8hp9"
+            ],
+            "package": "axios",
+            "version": "1.16.0"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-mmx7-hfxf-jppx",
+            "value": "GHSA-mmx7-hfxf-jppx"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm axios 1.16.0 is affected by CVE-2026-67316, GHSA-mmx7-hfxf-jppx (CVSS 6.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-67316",
+              "GHSA-mmx7-hfxf-jppx"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-mmx7-hfxf-jppx"
+            ],
+            "package": "axios",
+            "version": "1.16.0"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-mwf2-3pr3-8698",
+            "value": "GHSA-mwf2-3pr3-8698"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm axios 1.16.0 is affected by CVE-2026-67318, GHSA-mwf2-3pr3-8698 (CVSS 6.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-67318",
+              "GHSA-mwf2-3pr3-8698"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-mwf2-3pr3-8698"
+            ],
+            "package": "axios",
+            "version": "1.16.0"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-pmv8-rq9r-6j72",
+            "value": "GHSA-pmv8-rq9r-6j72"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm axios 1.16.0 is affected by CVE-2026-67312, GHSA-pmv8-rq9r-6j72 (CVSS 6.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-67312",
+              "GHSA-pmv8-rq9r-6j72"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-pmv8-rq9r-6j72"
+            ],
+            "package": "axios",
+            "version": "1.16.0"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-xj6q-8x83-jv6g",
+            "value": "GHSA-xj6q-8x83-jv6g"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm axios 1.16.0 is affected by CVE-2026-67314, GHSA-xj6q-8x83-jv6g (CVSS 6.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-67314",
+              "GHSA-xj6q-8x83-jv6g"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-xj6q-8x83-jv6g"
+            ],
+            "package": "axios",
+            "version": "1.16.0"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-v422-hmwv-36x6",
+            "value": "GHSA-v422-hmwv-36x6"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm body-parser 1.20.5 is affected by CVE-2026-12590, GHSA-v422-hmwv-36x6 (CVSS 3.7)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-12590",
+              "GHSA-v422-hmwv-36x6"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-v422-hmwv-36x6"
+            ],
+            "package": "body-parser",
+            "version": "1.20.5"
+          },
+          "severity": "INFO",
+          "severity_class": "low"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-3jxr-9vmj-r5cp",
+            "value": "GHSA-3jxr-9vmj-r5cp"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm brace-expansion 1.1.14 is affected by CVE-2026-13149, GHSA-3jxr-9vmj-r5cp (CVSS 7.7)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-13149",
+              "GHSA-3jxr-9vmj-r5cp"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-3jxr-9vmj-r5cp"
+            ],
+            "package": "brace-expansion",
+            "version": "1.1.14"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-mh99-v99m-4gvg",
+            "value": "GHSA-mh99-v99m-4gvg"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm brace-expansion 1.1.14 is affected by CVE-2026-14257, GHSA-mh99-v99m-4gvg (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-14257",
+              "GHSA-mh99-v99m-4gvg"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-mh99-v99m-4gvg"
+            ],
+            "package": "brace-expansion",
+            "version": "1.1.14"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-rgw5-rvv9-x895",
+            "value": "GHSA-rgw5-rvv9-x895"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm brace-expansion 1.1.14 is affected by CVE-2026-69152, GHSA-rgw5-rvv9-x895 (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-69152",
+              "GHSA-rgw5-rvv9-x895"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-rgw5-rvv9-x895"
+            ],
+            "package": "brace-expansion",
+            "version": "1.1.14"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-hmw2-7cc7-3qxx",
+            "value": "GHSA-hmw2-7cc7-3qxx"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm form-data 2.5.5 is affected by CVE-2026-12143, GHSA-hmw2-7cc7-3qxx (CVSS 8.7)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-12143",
+              "GHSA-hmw2-7cc7-3qxx"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-hmw2-7cc7-3qxx"
+            ],
+            "package": "form-data",
+            "version": "2.5.5"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-hmw2-7cc7-3qxx",
+            "value": "GHSA-hmw2-7cc7-3qxx"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm form-data 4.0.5 is affected by CVE-2026-12143, GHSA-hmw2-7cc7-3qxx (CVSS 8.7)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-12143",
+              "GHSA-hmw2-7cc7-3qxx"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-hmw2-7cc7-3qxx"
+            ],
+            "package": "form-data",
+            "version": "4.0.5"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-52cp-r559-cp3m",
+            "value": "GHSA-52cp-r559-cp3m"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm js-yaml 3.14.2 is affected by CVE-2026-59869, GHSA-52cp-r559-cp3m (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-59869",
+              "GHSA-52cp-r559-cp3m"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-52cp-r559-cp3m"
+            ],
+            "package": "js-yaml",
+            "version": "3.14.2"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-5p4m-2wfm-xmqj",
+            "value": "GHSA-5p4m-2wfm-xmqj"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm js-yaml 3.14.2 is affected by GHSA-5p4m-2wfm-xmqj (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "GHSA-5p4m-2wfm-xmqj"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-5p4m-2wfm-xmqj"
+            ],
+            "package": "js-yaml",
+            "version": "3.14.2"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-h67p-54hq-rp68",
+            "value": "GHSA-h67p-54hq-rp68"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm js-yaml 3.14.2 is affected by CVE-2026-53550, GHSA-h67p-54hq-rp68 (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-53550",
+              "GHSA-h67p-54hq-rp68"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-h67p-54hq-rp68"
+            ],
+            "package": "js-yaml",
+            "version": "3.14.2"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-4vj7-5mj6-jm8m",
+            "value": "GHSA-4vj7-5mj6-jm8m"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm morgan 1.10.1 is affected by CVE-2026-5078, GHSA-4vj7-5mj6-jm8m (CVSS 5.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-5078",
+              "GHSA-4vj7-5mj6-jm8m"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-4vj7-5mj6-jm8m"
+            ],
+            "package": "morgan",
+            "version": "1.10.1"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-q8mj-m7cp-5q26",
+            "value": "GHSA-q8mj-m7cp-5q26"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm qs 6.15.1 is affected by CVE-2026-8723, GHSA-q8mj-m7cp-5q26 (CVSS 6.3)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-8723",
+              "GHSA-q8mj-m7cp-5q26"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-q8mj-m7cp-5q26"
+            ],
+            "package": "qs",
+            "version": "6.15.1"
+          },
+          "severity": "WARNING",
+          "severity_class": "medium"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-w5hq-g745-h8pq",
+            "value": "GHSA-w5hq-g745-h8pq"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm uuid 3.4.0 is affected by CVE-2026-41907, CVE-2026-41988, GHSA-w5hq-g745-h8pq (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-41907",
+              "CVE-2026-41988",
+              "GHSA-w5hq-g745-h8pq"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-w5hq-g745-h8pq"
+            ],
+            "package": "uuid",
+            "version": "3.4.0"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-w5hq-g745-h8pq",
+            "value": "GHSA-w5hq-g745-h8pq"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm uuid 8.3.2 is affected by CVE-2026-41907, CVE-2026-41988, GHSA-w5hq-g745-h8pq (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-41907",
+              "CVE-2026-41988",
+              "GHSA-w5hq-g745-h8pq"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-w5hq-g745-h8pq"
+            ],
+            "package": "uuid",
+            "version": "8.3.2"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-w5hq-g745-h8pq",
+            "value": "GHSA-w5hq-g745-h8pq"
+          },
+          "location": {
+            "path": "core-services/pdf-service/package-lock.json",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "npm uuid 9.0.1 is affected by CVE-2026-41907, CVE-2026-41988, GHSA-w5hq-g745-h8pq (CVSS 7.5)",
+          "sca": {
+            "aliases": [
+              "CVE-2026-41907",
+              "CVE-2026-41988",
+              "GHSA-w5hq-g745-h8pq"
+            ],
+            "ecosystem": "npm",
+            "ids": [
+              "GHSA-w5hq-g745-h8pq"
+            ],
+            "package": "uuid",
+            "version": "9.0.1"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j92g-9f8w-j867",
+            "value": "GHSA-j92g-9f8w-j867"
+          },
+          "location": {
+            "path": "core-services/service-request/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.postgresql:postgresql 42.7.11 is affected by BIT-postgresql-jdbc-driver-2026-54291, CVE-2026-54291, GHSA-j92g-9f8w-j867 (CVSS 8.2)",
+          "sca": {
+            "aliases": [
+              "BIT-postgresql-jdbc-driver-2026-54291",
+              "CVE-2026-54291",
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "package": "org.postgresql:postgresql",
+            "version": "42.7.11"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j92g-9f8w-j867",
+            "value": "GHSA-j92g-9f8w-j867"
+          },
+          "location": {
+            "path": "tutorials/backend-developer-guide/btr-service/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.postgresql:postgresql 42.7.11 is affected by BIT-postgresql-jdbc-driver-2026-54291, CVE-2026-54291, GHSA-j92g-9f8w-j867 (CVSS 8.2)",
+          "sca": {
+            "aliases": [
+              "BIT-postgresql-jdbc-driver-2026-54291",
+              "CVE-2026-54291",
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "package": "org.postgresql:postgresql",
+            "version": "42.7.11"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        },
+        {
+          "code": {
+            "url": "https://osv.dev/vulnerability/GHSA-j92g-9f8w-j867",
+            "value": "GHSA-j92g-9f8w-j867"
+          },
+          "location": {
+            "path": "utilities/mdms-migration-toolkit/pom.xml",
+            "range": {
+              "start": {
+                "column": 1,
+                "line": 1
+              }
+            }
+          },
+          "message": "Maven org.postgresql:postgresql 42.7.11 is affected by BIT-postgresql-jdbc-driver-2026-54291, CVE-2026-54291, GHSA-j92g-9f8w-j867 (CVSS 8.2)",
+          "sca": {
+            "aliases": [
+              "BIT-postgresql-jdbc-driver-2026-54291",
+              "CVE-2026-54291",
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "ecosystem": "Maven",
+            "ids": [
+              "GHSA-j92g-9f8w-j867"
+            ],
+            "package": "org.postgresql:postgresql",
+            "version": "42.7.11"
+          },
+          "severity": "ERROR",
+          "severity_class": "high"
+        }
+      ],
+      "source": {
+        "name": "osv-scanner"
+      }
+    }
+  ],
+  "summary": {
+    "by_severity": {
+      "(ungraded)": 18,
+      "critical": 12,
+      "high": 73,
+      "low": 15,
+      "medium": 76
+    },
+    "total": 194
+  },
+  "tools": [
+    {
+      "components": [
+        "fork-digit-core"
+      ],
+      "detail": "",
+      "findings": 194,
+      "name": "osv-scanner",
+      "per_component": [
+        {
+          "component": "fork-digit-core",
+          "degraded": "",
+          "detail": "108 manifest(s) and 582 finding(s) were dropped: they are in this harness's own worktree copies of the repository, which are duplicates at paths the repository does not have",
+          "findings": 194,
+          "mutated": [],
+          "own_trees": 690,
+          "scanned": [
+            "accelerators/codegen/pom.xml",
+            "accelerators/gateway-kubernetes-discovery/go.mod",
+            "core-services/audit-service/pom.xml",
+            "core-services/boundary-service/pom.xml",
+            "core-services/egov-accesscontrol/pom.xml",
+            "core-services/egov-enc-service/pom.xml",
+            "core-services/egov-filestore/pom.xml",
+            "core-services/egov-idgen/pom.xml",
+            "core-services/egov-indexer/pom.xml",
+            "core-services/egov-localization/pom.xml",
+            "core-services/egov-location/pom.xml",
+            "core-services/egov-malware-detection/pom.xml",
+            "core-services/egov-mdms-service/pom.xml",
+            "core-services/egov-notification-mail/pom.xml",
+            "core-services/egov-notification-sms/pom.xml",
+            "core-services/egov-otp/pom.xml",
+            "core-services/egov-persister/pom.xml",
+            "core-services/egov-pg-service/pom.xml",
+            "core-services/egov-url-shortening/pom.xml",
+            "core-services/egov-user/pom.xml",
+            "core-services/egov-workflow-v2/pom.xml",
+            "core-services/gateway/pom.xml",
+            "core-services/internal-gateway-scg/pom.xml",
+            "core-services/libraries/enc-client/pom.xml",
+            "core-services/libraries/mdms-client/pom.xml",
+            "core-services/libraries/services-common/pom.xml",
+            "core-services/libraries/tracer/pom.xml",
+            "core-services/mdms-v2/pom.xml",
+            "core-services/pdf-service/package-lock.json",
+            "core-services/pom.xml",
+            "core-services/service-request/pom.xml",
+            "core-services/user-otp/pom.xml",
+            "tutorials/backend-developer-guide/btr-calculator/pom.xml",
+            "tutorials/backend-developer-guide/btr-service/pom.xml",
+            "utilities/boundary-migration/pom.xml",
+            "utilities/mdms-migration-toolkit/pom.xml"
+          ],
+          "status": "ok"
+        }
+      ],
+      "status": "ok"
+    }
+  ]
+}

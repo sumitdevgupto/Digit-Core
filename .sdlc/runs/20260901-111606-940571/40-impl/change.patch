@@ -1,0 +1,152 @@
+From 4f75b6c8df8bd21a120f5fd8eff24ffe1a41697e Mon Sep 17 00:00:00 2001
+From: sumitgupto <sumitgupto@gmail.com>
+Date: Tue, 1 Sep 2026 18:16:18 +0530
+Subject: [PATCH] sdlc(header-log): log only the tenant header, not the whole
+ map
+
+shortenUrl logged the entire bound header map at INFO, unlabelled. Callers of
+POST /shortener send an auth-token header, so every request wrote the caller's
+token to the application log.
+
+The endpoint uses exactly one header, tenantid, and only when multi-instance is
+on. The statement now names what it is reporting and carries that value alone.
+
+Two tests, both added here:
+  shortenUrl_doesNotLogHeaderValuesOtherThanTenantId - the regression proof.
+    Attaches a logback ListAppender and asserts a non-tenant header value never
+    reaches the logger. Fails against the unfixed controller with the whole map
+    in the message; passes against this commit.
+  shortenUrl_withNoTenantIdHeader_doesNotRaise - the absent-header criterion,
+    added after P6's review recorded that it was stated and never tested.
+---
+ .../controller/ShortenController.java         |  5 +-
+ .../controller/ShortenControllerTest.java     | 80 +++++++++++++++++++
+ 2 files changed, 84 insertions(+), 1 deletion(-)
+
+diff --git a/core-services/egov-url-shortening/src/main/java/org/egov/url/shortening/controller/ShortenController.java b/core-services/egov-url-shortening/src/main/java/org/egov/url/shortening/controller/ShortenController.java
+index cd41479..53b35c8 100644
+--- a/core-services/egov-url-shortening/src/main/java/org/egov/url/shortening/controller/ShortenController.java
++++ b/core-services/egov-url-shortening/src/main/java/org/egov/url/shortening/controller/ShortenController.java
+@@ -41,7 +41,10 @@ public class ShortenController {
+     @RequestMapping(value = "/shortener", method=RequestMethod.POST, consumes = {"application/json"})
+     public String shortenUrl(@RequestBody @Valid final ShortenRequest shortenRequest,
+                              @RequestHeader Map<String,String> headers) throws Exception {
+-        log.info(headers.toString());
++        // Only the header this endpoint operates on. Logging the whole bound
++        // map wrote every caller-supplied header, auth tokens included, to
++        // INFO on every request.
++        log.info("shorten request received for tenant {}", headers.get("tenantid"));
+         // ULB specific tenantId
+         String tenantId;
+         if(!multiInstance){
+diff --git a/core-services/egov-url-shortening/src/test/java/org/egov/url/shortening/controller/ShortenControllerTest.java b/core-services/egov-url-shortening/src/test/java/org/egov/url/shortening/controller/ShortenControllerTest.java
+index 6e32056..4b67743 100644
+--- a/core-services/egov-url-shortening/src/test/java/org/egov/url/shortening/controller/ShortenControllerTest.java
++++ b/core-services/egov-url-shortening/src/test/java/org/egov/url/shortening/controller/ShortenControllerTest.java
+@@ -1,5 +1,8 @@
+ package org.egov.url.shortening.controller;
+ 
++import ch.qos.logback.classic.Logger;
++import ch.qos.logback.classic.spi.ILoggingEvent;
++import ch.qos.logback.core.read.ListAppender;
+ import com.fasterxml.jackson.databind.ObjectMapper;
+ import org.egov.tracer.model.CustomException;
+ import org.egov.url.shortening.model.ShortenRequest;
+@@ -13,10 +16,20 @@ import org.springframework.beans.factory.annotation.Autowired;
+ import org.springframework.test.web.servlet.MockMvc;
+ import org.springframework.web.client.RestTemplate;
+ 
++import org.slf4j.LoggerFactory;
++import org.springframework.test.util.ReflectionTestUtils;
++
+ import java.util.ArrayList;
++import java.util.LinkedHashMap;
++import java.util.Map;
++import java.util.stream.Collectors;
+ 
++import static org.junit.jupiter.api.Assertions.assertFalse;
+ import static org.junit.jupiter.api.Assertions.assertThrows;
++import static org.junit.jupiter.api.Assertions.assertTrue;
++import static org.mockito.ArgumentMatchers.any;
+ import static org.mockito.Mockito.mock;
++import static org.mockito.Mockito.when;
+ 
+ 
+ 
+@@ -31,6 +44,73 @@ class ShortenControllerTest {
+     private URLConverterService urlConverterService;
+ 
+ 
++    /**
++     * A request header carries an auth token. Before this test the controller
++     * logged the whole bound header map at INFO, so the token value reached the
++     * application log on every call. The value below is a fixed placeholder with
++     * no entropy in it: what is asserted is that it does not appear in the log,
++     * so it must be recognisable rather than realistic.
++     */
++    private static final String HEADER_VALUE_THAT_MUST_NOT_BE_LOGGED =
++            "HEADER-VALUE-THAT-MUST-NOT-BE-LOGGED";
++
++    @Test
++    @DisplayName("Only the tenantid header value reaches the log")
++    void shortenUrl_doesNotLogHeaderValuesOtherThanTenantId() throws Exception {
++        ListAppender<ILoggingEvent> appender = new ListAppender<>();
++        appender.start();
++        Logger controllerLog = (Logger) LoggerFactory.getLogger(ShortenController.class);
++        controllerLog.addAppender(appender);
++        try {
++            URLConverterService service = mock(URLConverterService.class);
++            when(service.shortenURL(any(), any(), any())).thenReturn("https://example.org/s/1");
++
++            ShortenController controller = new ShortenController(service);
++            ReflectionTestUtils.setField(controller, "multiInstance", Boolean.FALSE);
++            ReflectionTestUtils.setField(controller, "stateTenantId", "statelevel");
++
++            ShortenRequest shortenRequest = new ShortenRequest();
++            shortenRequest.setUrl("https://example.org/example");
++
++            Map<String, String> headers = new LinkedHashMap<>();
++            headers.put("tenantid", "statelevel.city");
++            headers.put("auth-token", HEADER_VALUE_THAT_MUST_NOT_BE_LOGGED);
++
++            controller.shortenUrl(shortenRequest, headers);
++
++            String logged = appender.list.stream()
++                    .map(ILoggingEvent::getFormattedMessage)
++                    .collect(Collectors.joining(System.lineSeparator()));
++
++            assertFalse(logged.contains(HEADER_VALUE_THAT_MUST_NOT_BE_LOGGED),
++                    "a header value other than tenantid reached the log: " + logged);
++            assertTrue(logged.contains("statelevel.city"),
++                    "the tenantid was not logged: " + logged);
++        } finally {
++            controllerLog.detachAppender(appender);
++        }
++    }
++
++    @Test
++    @DisplayName("A request with no tenantid header still logs without raising")
++    void shortenUrl_withNoTenantIdHeader_doesNotRaise() throws Exception {
++        URLConverterService service = mock(URLConverterService.class);
++        when(service.shortenURL(any(), any(), any())).thenReturn("https://example.org/s/2");
++
++        ShortenController controller = new ShortenController(service);
++        ReflectionTestUtils.setField(controller, "multiInstance", Boolean.FALSE);
++        ReflectionTestUtils.setField(controller, "stateTenantId", "statelevel");
++
++        ShortenRequest shortenRequest = new ShortenRequest();
++        shortenRequest.setUrl("https://example.org/example");
++
++        // No tenantid at all: the log statement reads a key that is not there.
++        Map<String, String> headers = new LinkedHashMap<>();
++        headers.put("accept", "application/json");
++
++        controller.shortenUrl(shortenRequest, headers);
++    }
++
+     @Test
+     @DisplayName("Should throws an exception when the id is invalid")
+     public void testRedirectUrlWhenIdIsInvalidThenThrowsException() {
+-- 
+2.55.0.windows.5
+

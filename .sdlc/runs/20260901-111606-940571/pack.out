@@ -1,0 +1,2 @@
+pack: D:\Egov\fork-digit-core\.sdlc\runs\20260901-111606-940571\pack\pack.md (~3900 tokens of 4000) + pack.json + pack.d2; svg not rendered: --no-svg
+  contracts: 353 node(s); files: contracts 10, direct 172, indirect 0, config 0, tests 234; elided in md: {'contracts_nodes': 332, 'contracts': 10, 'direct': 149, 'tests': 234}
