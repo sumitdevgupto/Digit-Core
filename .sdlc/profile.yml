@@ -38,7 +38,7 @@ stack_note: "java-maven was detected from a build manifest BELOW the repository 
 #   triage, release, deploy*, verify*, closeout        (* estate / graph tiers)
 # The solo default below runs 8 of them. Phases you remove are skipped entirely;
 # ordering is fixed by the spec and is not affected by the order you list them in.
-phases: [intake, requirements, design, implementation, test, review, triage, release, deploy, verify, closeout]
+phases: [intake, requirements, scoping, design, implementation, test, review, triage, release, deploy, verify, closeout]
 # `phases[]` SELECTS; it does not sequence - order is the spec's. A name that is
 # not a phase is refused rather than dropped, and a phase listed without the
 # capability it needs (scoping without a graph) is reported as skipped-for-cause,
@@ -62,7 +62,7 @@ phases: [intake, requirements, design, implementation, test, review, triage, rel
 # which is what makes it worth more than a floor. The installer emits `team`
 # for a multi-component workspace, and hand-editing it back to `solo` is refused
 # at run time rather than only at install time.
-gate_profile: solo                # solo | team | regulated
+gate_profile: team                # solo | team | regulated
 signing: none                            # none | dsse (cross-person attribution)
 
 # Optional per-gate override. A gate may be made HARDER than the preset makes it,
@@ -72,7 +72,7 @@ signing: none                            # none | dsse (cross-person attribution
 #   G1: hard                             # hard | advisory
 
 # ── Test & coverage ───────────────────────────────────────────────────────────
-test_command: ""         # full suite; must exit 0 with 0 failures
+test_command: "mvn -B -f core-services/egov-url-shortening/pom.xml test"         # full suite; must exit 0 with 0 failures
 coverage_command: "" # produces a coverage report
 coverage_threshold: 90   # minimum % on CHANGED files
 coverage_scope: changed                  # changed | whole
@@ -119,7 +119,7 @@ review_suppress: []
 
 # ── Quality / build / deploy (blank string = step skipped) ─────────────────────
 lint_command: ""
-build_command: ""
+build_command: "mvn -B -f core-services/egov-url-shortening/pom.xml -DskipTests package"
 deploy_command: "python .sdlc/deploy/deploy.py"   # rebuilds the artifact and replaces
                                                  #   the running process, then waits for
                                                  #   health - a config change is only
