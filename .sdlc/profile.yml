@@ -76,7 +76,7 @@ test_command: "mvn -B -f core-services/egov-url-shortening/pom.xml test"        
 coverage_command: "" # produces a coverage report
 coverage_threshold: 90   # minimum % on CHANGED files
 coverage_scope: changed                  # changed | whole
-known_failures: []                       # tests already red before you started;
+known_failures: ["org.egov.UrlSorteningApplicationTest.testGetObjectMapper"]                       # tests already red before you started;
                                          #   listed as evidence, never silently ignored
 
 # Supply-chain findings you are ACCEPTING rather than fixing in the change you
