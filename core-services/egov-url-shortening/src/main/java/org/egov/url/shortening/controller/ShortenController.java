@@ -41,7 +41,10 @@ public class ShortenController {
     @RequestMapping(value = "/shortener", method=RequestMethod.POST, consumes = {"application/json"})
     public String shortenUrl(@RequestBody @Valid final ShortenRequest shortenRequest,
                              @RequestHeader Map<String,String> headers) throws Exception {
-        log.info(headers.toString());
+        // Only the header this endpoint operates on. Logging the whole bound
+        // map wrote every caller-supplied header, auth tokens included, to
+        // INFO on every request.
+        log.info("shorten request received for tenant {}", headers.get("tenantid"));
         // ULB specific tenantId
         String tenantId;
         if(!multiInstance){

@@ -1,0 +1,14 @@
+{
+  "checks": 1,
+  "failed": [
+    "approval ledger"
+  ],
+  "logs": {
+    "approval ledger": "approval ledger\tVerify the approval ledger\t\ufeff2026-09-01T16:07:22.1536009Z ##[group]Run python .sdlc/ledger_check.py --ledger \\\napproval ledger\tVerify the approval ledger\t2026-09-01T16:07:22.1536867Z ^[[36;1mpython .sdlc/ledger_check.py --ledger \\^[[0m\napproval ledger\tVerify the approval ledger\t2026-09-01T16:07:22.1537439Z ^[[36;1m  --target . \\^[[0m\napproval ledger\tVerify the approval ledger\t2026-09-01T16:07:22.1537868Z ^[[36;1m  --base \"$BASE_SHA\" \\^[[0m\napproval ledger\tVerify the approval ledger\t2026-09-01T16:07:22.1538370Z ^[[36;1m  --branch \"$HEAD_REF\"^[[0m\napproval ledger\tVerify the approval ledger\t2026-09-01T16:07:22.1572433Z shell: /usr/bin/bash -e {0}\napproval ledger\tVerify the approval ledger\t2026-09-01T16:07:22.1572958Z env:\napproval ledger\tVerify the approval ledger\t2026-09-01T16:07:22.1573415Z   pythonLocation: /opt/hostedtoolcache/Python/3.14.7/x64\napproval ledger\tVerify the approval ledger\t2026-09-01T16:07:22.1574215Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.14.7/x64/lib/pkgconfig\napproval ledger\tVerify the approval ledger\t2026-09-01T16:07:22.1574860Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.7/x64\napproval ledger\tVerify the approval ledger\t2026-09-01T16:07:22.1575496Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.7/x64\napproval ledger\tVerify the approval ledger\t2026-09-01T16:07:22.1576087Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.7/x64\napproval ledger\tVerify the approval ledger\t2026-09-01T16:07:22.1576658Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.14.7/x64/lib\napproval ledger\tVerify the approval ledger\t2026-09-01T16:07:22.1577263Z   BASE_SHA: 6305d7731418a8b624a9fb88df5f5ec7a2c023bc\napproval ledger\tVerify the approval ledger\t2026-09-01T16:07:22.1577871Z   HEAD_REF: sdlc/20260901-111606-940571\napproval ledger\tVerify the approval ledger\t2026-09-01T16:07:22.1578348Z ##[endgroup]\napproval ledger\tVerify the approval ledger\t2026-09-01T16:07:23.7963569Z ledger check: 4 run(s), append-only vs 6305d7731418a8b624a9fb88df5f5ec7a2c023bc, G4 for 20260901-111606-940571\napproval ledger\tVerify the approval ledger\t2026-09-01T16:07:23.7964809Z   !! [merge-ready] 20260901-111606-940571: the branch is named for a run that has no folder under /home/runner/work/Digit-Core/Digit-Core/.sdlc/runs\napproval ledger\tVerify the approval ledger\t2026-09-01T16:07:23.7965567Z FAILED - 1 problem(s). This ledger does not support a merge.\napproval ledger\tVerify the approval ledger\t2026-09-01T16:07:23.8069926Z ##[error]Process completed with exit code 1."
+  },
+  "pending": [],
+  "schema_version": 1,
+  "state": "red",
+  "unknown": [],
+  "why": "1 check(s) failed: approval ledger"
+}

@@ -1,0 +1,59 @@
+{
+  "at": "2026-09-01T13:27:37Z",
+  "coverage": {
+    "fork-digit-core": {
+      "matched": 0,
+      "met": null,
+      "of": 2,
+      "percent": null,
+      "threshold": 90,
+      "why": "no coverage report under fork-digit-core - looked for cobertura.xml, coverage.xml, jacoco.xml, jacocoTestReport.xml, lcov.dat, lcov.info"
+    }
+  },
+  "cycles": [],
+  "dry_run": false,
+  "enforcement": "advisory",
+  "notes": [],
+  "order": [
+    "fork-digit-core"
+  ],
+  "run": "20260901-111606-940571",
+  "schema": 1,
+  "seeds": [
+    "fork-digit-core"
+  ],
+  "steps": [
+    {
+      "command": "mvn -B -f core-services/egov-url-shortening/pom.xml -DskipTests package",
+      "component": "fork-digit-core",
+      "exit_code": 0,
+      "note": "",
+      "seconds": 4.9,
+      "source": "top-level",
+      "step": "build",
+      "verdict": "green"
+    },
+    {
+      "command": "mvn -B -f core-services/egov-url-shortening/pom.xml test",
+      "component": "fork-digit-core",
+      "exit_code": 1,
+      "note": "exit 1, the baseline was red, and 1 failure(s) are declared pre-existing: org.egov.UrlSorteningApplicationTest.testGetObjectMapper",
+      "seconds": 6.6,
+      "source": "top-level",
+      "step": "test",
+      "verdict": "quarantined"
+    },
+    {
+      "command": "",
+      "component": "fork-digit-core",
+      "exit_code": null,
+      "note": "fork-digit-core declares no coverage_command, so its coverage is unmeasurable - which is a finding, not a pass",
+      "seconds": 0.0,
+      "source": "",
+      "step": "coverage",
+      "verdict": "not-declared"
+    }
+  ],
+  "unscoped": [],
+  "verdict": "green"
+}

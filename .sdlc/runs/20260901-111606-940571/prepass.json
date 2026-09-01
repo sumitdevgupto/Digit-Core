@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "scope": {
+    "empty_after_exclude": false,
+    "exclude_patterns": [],
+    "excluded": [],
+    "files": [
+      "core-services/egov-url-shortening/src/main/java/org/egov/url/shortening/controller/ShortenController.java",
+      "core-services/egov-url-shortening/src/test/java/org/egov/url/shortening/controller/ShortenControllerTest.java"
+    ],
+    "mode": "diff",
+    "notes": []
+  },
+  "sources": [],
+  "summary": {
+    "by_severity": {},
+    "total": 0
+  },
+  "tools": [
+    {
+      "detail": "",
+      "findings": 0,
+      "name": "gitleaks",
+      "own_trees": 0,
+      "status": "ok"
+    },
+    {
+      "detail": "",
+      "findings": 0,
+      "name": "ast-grep",
+      "own_trees": 0,
+      "rules": [
+        "java.yml",
+        "javascript.yml",
+        "python.yml",
+        "typescript.yml"
+      ],
+      "status": "ok"
+    }
+  ]
+}
